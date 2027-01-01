@@ -61,8 +61,8 @@ def inline(s, prefix=""):
     s = re.sub(r"\[([^\[\]]+)\]\((https://[^\s)]+)\)", r'<a href="\2" rel="noopener">\1</a>', s)
     s = re.sub(r"\{([^{}]+?) // ([^{}]+?)\}",
                r'<span class="frac"><span>\1</span><span class="vh"> / </span><span>\2</span></span>', s)
-    s = re.sub(r"\^([^\s^]{1,14})\^", r"<sup>\1</sup>", s)
-    s = re.sub(r"~([^\s~]{1,14})~", r"<sub>\1</sub>", s)
+    s = re.sub(r"\^([^\s^]{1,24})\^", r"<sup>\1</sup>", s)
+    s = re.sub(r"~([^\s~]{1,24})~", r"<sub>\1</sub>", s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
     return s
