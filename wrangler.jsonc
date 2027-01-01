@@ -1,0 +1,7 @@
+{
+  // Tells Cloudflare which folder to publish. Without it, preview builds of branches fail.
+  "name": "icdl",
+  "compatibility_date": "2026-12-17",
+  "observability": { "enabled": true },
+  "assets": { "directory": "icdl-site" }
+}
