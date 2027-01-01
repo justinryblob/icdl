@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="660" height="330" fill="#FFFFFF"/>
+<rect x="52" y="165" width="196" height="93" rx="8" fill="#DCE5FE" stroke="none" stroke-width="0"/>
+<path d="M42,20 L50,26 V250 Q50,260 60,260 H240 Q250,260 250,250 V26 L258,20" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<rect x="412" y="55" width="196" height="203" rx="8" fill="#DCE5FE" stroke="none" stroke-width="0"/>
+<path d="M402,20 L410,26 V250 Q410,260 420,260 H600 Q610,260 610,250 V26 L618,20" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<line x1="285" y1="140" x2="375" y2="140" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="361.9,130.8 375,140 361.9,149.2" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="330" y="117.2" font-size="15" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">+ WATER</text>
+<circle cx="75" cy="190" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="108" cy="185" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="145" cy="192" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="182" cy="186" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="222" cy="190" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="80" cy="232" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="118" cy="228" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="155" cy="236" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="190" cy="228" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="226" cy="234" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="440" cy="80" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="500" cy="95" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="575" cy="78" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="450" cy="140" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="535" cy="135" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="585" cy="165" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="440" cy="200" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="500" cy="185" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="540" cy="225" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="470" cy="240" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<text x="150" y="300.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">CONCENTRATED</text>
+<text x="510" y="300.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">DILUTE</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" width="700" height="350" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="700" height="350" fill="#FFFFFF"/>
+<line x1="189.7" y1="124" x2="189.7" y2="46" stroke="#9EB5FA" stroke-width="9"/>
+<polyline points="269.3,170 269.3,248 337.3,287" fill="none" stroke="#9EB5FA" stroke-width="9"/>
+<polyline points="110,170 189.7,124 269.3,170 349,124 428.7,170 508.4,124" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<circle cx="110" cy="198" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="110" y="203.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">1</text>
+<circle cx="165.7" cy="104" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="165.7" y="110" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">2</text>
+<circle cx="293.3" cy="190" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="293.3" y="195.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">3</text>
+<circle cx="349" cy="96" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="349" y="102" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">4</text>
+<circle cx="428.7" cy="198" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="428.7" y="203.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">5</text>
+<circle cx="508.4" cy="96" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="508.4" y="102" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">6</text>
+<text x="207.7" y="65.7" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8">methyl</text>
+<text x="353.3" y="285.7" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8">ethyl</text>
+<text x="600" y="68.4" font-size="24" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">hexane</text>
+<text x="350" y="338.4" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">3-ethyl-2-methylhexane</text>
+</svg>

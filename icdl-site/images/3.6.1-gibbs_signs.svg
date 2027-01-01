@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="430" fill="#FFFFFF"/>
+<polyline points="70,20 70,390 590,390" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="38" y="212" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">ΔG</text>
+<text x="330" y="420.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">TEMPERATURE</text>
+<rect x="73" y="205" width="517" height="182" fill="#DCE5FE"/>
+<line x1="70" y1="205" x2="590" y2="205" stroke="#6D90F8" stroke-width="4"/>
+<line x1="75.2" y1="140.2" x2="590" y2="47.8" stroke="#6D90F8" stroke-width="5"/>
+<text x="600" y="53.7" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">ΔH +, ΔS −: never</text>
+<line x1="75.2" y1="75.5" x2="590" y2="306.8" stroke="#3D6CF6" stroke-width="5"/>
+<text x="600" y="312.7" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">ΔH +, ΔS +: when hot</text>
+<line x1="75.2" y1="334.5" x2="590" y2="112.5" stroke="#3D6CF6" stroke-width="5" stroke-dasharray="12 9"/>
+<text x="600" y="118.5" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">ΔH −, ΔS −: when cold</text>
+<line x1="75.2" y1="269.8" x2="590" y2="362.2" stroke="#6D90F8" stroke-width="5" stroke-dasharray="3 9"/>
+<text x="600" y="368.2" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">ΔH −, ΔS +: always</text>
+<text x="100" y="373.6" font-size="16" font-weight="500" text-anchor="start" letter-spacing="0" fill="#3D6CF6">spontaneous below the line</text>
+<text x="600" y="210.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8">ΔG = 0</text>
+</svg>

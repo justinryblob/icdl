@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="500" fill="#FFFFFF"/>
+<rect x="72" y="295" width="246" height="153" rx="8" fill="#DCE5FE" stroke="none" stroke-width="0"/>
+<path d="M62,240 L70,246 V440 Q70,450 80,450 H310 Q320,450 320,440 V246 L328,240" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<rect x="482" y="295" width="246" height="153" rx="8" fill="#DCE5FE" stroke="none" stroke-width="0"/>
+<path d="M472,240 L480,246 V440 Q480,450 490,450 H720 Q730,450 730,440 V246 L738,240" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<rect x="125" y="190" width="42" height="225" rx="3" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="4"/>
+<rect x="633" y="190" width="42" height="225" rx="3" fill="#6D90F8" stroke="#3D6CF6" stroke-width="4"/>
+<text x="146" y="227" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Zn</text>
+<text x="654" y="227" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Cu</text>
+<polyline points="146,190 146,75 350,75" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="450,75 654,75 654,190" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="400" cy="75" r="48" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="5"/>
+<text x="400" y="82.3" font-size="21" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1.10 V</text>
+<line x1="215" y1="52" x2="305" y2="52" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="294.4,44.5 305,52 294.4,59.5" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<text x="260" y="37.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8">e⁻</text>
+<line x1="500" y1="52" x2="590" y2="52" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="579.4,44.5 590,52 579.4,59.5" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<text x="545" y="37.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8">e⁻</text>
+<path d="M255,345 V225 Q255,180 300,180 H500 Q545,180 545,225 V345" fill="none" stroke="#3D6CF6" stroke-width="38"/>
+<path d="M255,345 V225 Q255,180 300,180 H500 Q545,180 545,225 V345" fill="none" stroke="#FFFFFF" stroke-width="30"/>
+<text x="400" y="185.2" font-size="15" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">SALT BRIDGE</text>
+<line x1="390" y1="226" x2="305" y2="226" stroke="#6D90F8" stroke-width="3.5"/>
+<polyline points="313.2,231.7 305,226 313.2,220.3" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<text x="366" y="253.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8">anions</text>
+<line x1="410" y1="226" x2="495" y2="226" stroke="#6D90F8" stroke-width="3.5"/>
+<polyline points="486.8,220.3 495,226 486.8,231.7" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<text x="434" y="253.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8">cations</text>
+<text x="212" y="392" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Zn²⁺</text>
+<text x="212" y="426.3" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">SO₄²⁻</text>
+<text x="590" y="392" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Cu²⁺</text>
+<text x="580" y="426.3" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">SO₄²⁻</text>
+<text x="195" y="483.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1" fill="#3D6CF6">ANODE: OXIDATION</text>
+<text x="605" y="483.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1" fill="#3D6CF6">CATHODE: REDUCTION</text>
+</svg>

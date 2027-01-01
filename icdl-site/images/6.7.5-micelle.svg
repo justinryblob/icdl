@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="820" height="430" fill="#FFFFFF"/>
+<circle cx="55" cy="150" r="24" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="43" y1="150" x2="67" y2="150" stroke="#FFFFFF" stroke-width="3.84"/>
+<polyline points="79,150 84,158 107.4,144.5 130.8,158 154.1,144.5 177.5,158 200.9,144.5 224.3,158 247.7,144.5 271.1,158 294.4,144.5 317.8,158" fill="none" stroke="#6D90F8" stroke-width="5"/>
+<text x="55" y="212" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">head</text>
+<text x="55" y="234.6" font-size="16" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">loves water</text>
+<text x="220" y="212" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">tail</text>
+<text x="220" y="234.6" font-size="16" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">loves grease</text>
+<circle cx="600" cy="215" r="78" fill="#9EB5FA" stroke="none" stroke-width="4"/>
+<polyline points="748,210 735,220 722,210 709,220 696,210 683,220 670,210 657,220" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="765" cy="215" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="756.5" y1="215" x2="773.5" y2="215" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="740.8,260.9 725.1,265.9 716.4,252 700.7,257 691.9,243.1 676.3,248.1 667.5,234.2 651.9,239.2" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="755" cy="271.4" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="746.5" y1="271.4" x2="763.5" y2="271.4" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="716.6,306.3 700.2,305.6 696.7,289.6 680.3,288.9 676.8,272.9 660.4,272.2 656.8,256.2 640.5,255.5" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="726.4" cy="321.1" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="717.9" y1="321.1" x2="734.9" y2="321.1" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="678.3,340.7 663.2,334.4 665.3,318.2 650.2,311.9 652.3,295.6 637.2,289.4 639.3,273.1 624.2,266.9" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="682.5" cy="357.9" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="674" y1="357.9" x2="691" y2="357.9" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="630.6,359.9 618.5,348.8 626.1,334.3 614,323.2 621.6,308.7 609.5,297.6 617.1,283.1 605,272" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="628.7" cy="377.5" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="620.2" y1="377.5" x2="637.2" y2="377.5" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="579.2,361.6 571.6,347.1 583.7,336 576.1,321.5 588.3,310.4 580.7,295.9 592.8,284.8 585.2,270.3" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="571.3" cy="377.5" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="562.8" y1="377.5" x2="579.8" y2="377.5" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="530.3,345.7 528.2,329.4 543.3,323.2 541.2,306.9 556.3,300.6 554.2,284.4 569.3,278.1 567.2,261.9" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="517.5" cy="357.9" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="509" y1="357.9" x2="526" y2="357.9" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="489.8,314 493.4,297.9 509.8,297.3 513.3,281.2 529.7,280.5 533.2,264.5 549.6,263.8 553.1,247.8" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="473.6" cy="321.1" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="465.1" y1="321.1" x2="482.1" y2="321.1" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="462.6,270.3 471.4,256.5 487.1,261.4 495.9,247.6 511.5,252.5 520.3,238.7 535.9,243.6 544.7,229.8" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="445" cy="271.4" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="436.5" y1="271.4" x2="453.5" y2="271.4" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="452,220 465,210 478,220 491,210 504,220 517,210 530,220 543,210" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="435" cy="215" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="426.5" y1="215" x2="443.5" y2="215" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="459.2,169.1 474.9,164.1 483.6,178 499.3,173 508.1,186.9 523.7,181.9 532.5,195.8 548.1,190.8" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="445" cy="158.6" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="436.5" y1="158.6" x2="453.5" y2="158.6" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="483.4,123.7 499.8,124.4 503.3,140.4 519.7,141.1 523.2,157.1 539.6,157.8 543.2,173.8 559.5,174.5" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="473.6" cy="108.9" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="465.1" y1="108.9" x2="482.1" y2="108.9" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="521.7,89.3 536.8,95.6 534.7,111.8 549.8,118.1 547.7,134.4 562.8,140.6 560.7,156.9 575.8,163.1" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="517.5" cy="72.1" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="509" y1="72.1" x2="526" y2="72.1" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="569.4,70.1 581.5,81.2 573.9,95.7 586,106.8 578.4,121.3 590.5,132.4 582.9,146.9 595,158" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="571.3" cy="52.5" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="562.8" y1="52.5" x2="579.8" y2="52.5" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="620.8,68.4 628.4,82.9 616.3,94 623.9,108.5 611.7,119.6 619.3,134.1 607.2,145.2 614.8,159.7" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="628.7" cy="52.5" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="620.2" y1="52.5" x2="637.2" y2="52.5" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="669.7,84.3 671.8,100.6 656.7,106.8 658.8,123.1 643.7,129.4 645.8,145.6 630.7,151.9 632.8,168.1" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="682.5" cy="72.1" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="674" y1="72.1" x2="691" y2="72.1" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="710.2,116 706.6,132.1 690.2,132.7 686.7,148.8 670.3,149.5 666.8,165.5 650.4,166.2 646.9,182.2" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="726.4" cy="108.9" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="717.9" y1="108.9" x2="734.9" y2="108.9" stroke="#FFFFFF" stroke-width="2.72"/>
+<polyline points="737.4,159.7 728.6,173.5 712.9,168.6 704.1,182.4 688.5,177.5 679.7,191.3 664.1,186.4 655.3,200.2" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<circle cx="755" cy="158.6" r="17" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="746.5" y1="158.6" x2="763.5" y2="158.6" stroke="#FFFFFF" stroke-width="2.72"/>
+<circle cx="600" cy="215" r="42" fill="#9EB5FA" stroke="none" stroke-width="4"/>
+<text x="600" y="222" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">grease</text>
+<text x="600" y="417.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">MICELLE</text>
+<text x="190" y="417.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">ONE SOAP MOLECULE</text>
+</svg>

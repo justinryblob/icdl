@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="840" height="300" fill="#FFFFFF"/>
+<polyline points="50,40 50,205 250,205" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="150" y="237.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">TIME</text>
+<text x="50" y="27.4" font-size="21" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">[A]</text>
+<line x1="56" y1="59.8" x2="236" y2="180.2" stroke="#3D6CF6" stroke-width="5.5"/>
+<text x="245" y="58" font-size="17" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">slope = −k</text>
+<text x="150" y="277.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">ZERO ORDER</text>
+<polyline points="330,40 330,205 530,205" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="430" y="237.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">TIME</text>
+<text x="330" y="27.4" font-size="21" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">ln [A]</text>
+<line x1="336" y1="59.8" x2="516" y2="180.2" stroke="#3D6CF6" stroke-width="5.5"/>
+<text x="525" y="58" font-size="17" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">slope = −k</text>
+<text x="430" y="277.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">FIRST ORDER</text>
+<polyline points="610,40 610,205 810,205" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="710" y="237.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">TIME</text>
+<text x="610" y="27.4" font-size="21" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1/[A]</text>
+<line x1="616" y1="172" x2="796" y2="56.5" stroke="#3D6CF6" stroke-width="5.5"/>
+<text x="630" y="58" font-size="17" font-weight="500" text-anchor="start" letter-spacing="0" fill="#3D6CF6">slope = +k</text>
+<text x="710" y="277.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">SECOND ORDER</text>
+</svg>

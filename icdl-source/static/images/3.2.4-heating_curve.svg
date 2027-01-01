@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="820" height="440" fill="#FFFFFF"/>
+<polyline points="95,20 95,360 785,360" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="440" y="412.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">HEAT ADDED (kJ)</text>
+<text x="29" y="196.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 29 190)">TEMPERATURE (°C)</text>
+<line x1="95" y1="290" x2="785" y2="290" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="84" y="295.9" font-size="17" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">0</text>
+<line x1="95" y1="90" x2="785" y2="90" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="84" y="96" font-size="17" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">100</text>
+<polyline points="95,330 104.1,290 176.9,290 268.1,90 760.7,90 769.5,50" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="216.1" y="381.9" font-size="14" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">10</text>
+<text x="337.1" y="381.9" font-size="14" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">20</text>
+<text x="458.2" y="381.9" font-size="14" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">30</text>
+<text x="579.2" y="381.9" font-size="14" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">40</text>
+<text x="700.3" y="381.9" font-size="14" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">50</text>
+<text x="105.9" y="344.3" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">ice</text>
+<text x="141" y="270.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">melting</text>
+<text x="252.4" y="206.3" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">liquid water</text>
+<text x="506.6" y="73" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">boiling: 40.7 kJ</text>
+<text x="755.9" y="44.3" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">steam</text>
+</svg>

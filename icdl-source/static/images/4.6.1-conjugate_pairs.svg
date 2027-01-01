@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="760" height="270" fill="#FFFFFF"/>
+<text x="90" y="145.5" font-size="30" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">NH₃</text>
+<text x="90" y="172.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#6D90F8">base</text>
+<text x="270" y="145.5" font-size="30" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H₂O</text>
+<text x="270" y="172.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#6D90F8">acid</text>
+<text x="500" y="145.5" font-size="30" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">NH₄⁺</text>
+<text x="500" y="172.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#6D90F8">acid</text>
+<text x="680" y="145.5" font-size="30" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">OH⁻</text>
+<text x="680" y="172.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#6D90F8">base</text>
+<text x="180" y="144.8" font-size="28" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">+</text>
+<text x="592" y="144.8" font-size="28" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">+</text>
+<line x1="340" y1="129" x2="420" y2="129" stroke="#3D6CF6" stroke-width="3.5"/>
+<line x1="408" y1="120" x2="420" y2="129" stroke="#3D6CF6" stroke-width="3.5"/>
+<line x1="340" y1="141" x2="420" y2="141" stroke="#3D6CF6" stroke-width="3.5"/>
+<line x1="352" y1="150" x2="340" y2="141" stroke="#3D6CF6" stroke-width="3.5"/>
+<path d="M90,108 V62 H500 V108" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<text x="295" y="43.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">CONJUGATE PAIR</text>
+<path d="M270,188 V222 H680 V188" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<text x="475" y="253.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">CONJUGATE PAIR</text>
+</svg>

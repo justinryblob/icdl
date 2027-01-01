@@ -17,11 +17,30 @@ Build command: `python3 build.py`   Build output directory: `dist`
 3. Run `python3 build.py` and re-upload.
 
 ## Add a unit
-Copy a unit block in `book.json`, give it a new `slug` (e.g. `unit-2`), add its `content/unit-2/` files, rebuild.
+Copy a unit block in `book.json`, give it a new `slug` (e.g. `unit-7`), add its `content/unit-7/` files, rebuild.
 
 ## Markdown supported
-Paragraphs, `### Subheading`, `1.` lists, `- ` lists, `**bold**`, `*italic*`, and figures:
-`![alt text](images/file.png "Caption")` (put the image in `static/images/`).
+Paragraphs, `### Subheading`, `1.` lists, `- ` lists, `| tables |`, `**bold**`, `*italic*`, and figures:
+`![alt text](images/file.png "Caption")` (put the PNG or SVG in `static/images/`).
+
+| Write | To get |
+|---|---|
+| `H~2~O`, `Na^+^` | subscript, superscript |
+| `{top // bottom}` | a stacked fraction |
+| `> E = hf` | a centred equation line |
+| `[[2.4.1]]` | a link to that lesson, with its title (the build warns if it doesn't exist) |
+| `[text](https://...)` | an outside link |
+
+Three kinds of box. Each ends with a line that is only `:::`
+
+    :::example Title        a worked example
+    :::deeper Title         a collapsed "Going deeper" section
+    :::quiz                 "Check yourself": lines starting with Q: and A:, answers hidden until clicked
+
+## Lesson shape
+Hook, core idea, worked example, common misconceptions, going deeper, check yourself.
 
 ## Images
 Originals are used untouched. In dark mode they are colour-inverted by CSS only (see `--img-filter` in `static/style.css`).
+The SVG diagrams are drawn by the scripts in `tools/` (`draw.py` is the drawing kit). To change one, edit its function and run
+`python3 tools/figures_1_2.py` (or `figures_3_4.py`, `figures_5_6.py`), then rebuild.

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="380" fill="#FFFFFF"/>
+<circle cx="50" cy="90" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="50" y="98.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="92" cy="90" r="26" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="92" y="98.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">N</text>
+<line x1="132" y1="90" x2="172" y2="90" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="163,83.7 172,90 163,96.3" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<circle cx="260" cy="71" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="260" y="79.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="218" cy="95" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="218" y="103.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="302" cy="95" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="302" y="103.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<line x1="365" y1="90" x2="430" y2="90" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="416.9,80.8 430,90 416.9,99.2" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<circle cx="490" cy="90" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="490" y="98.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="572" cy="90" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="572" y="98.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="531" cy="74" r="26" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="531" y="82.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">N</text>
+<circle cx="685" cy="90" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="685" y="98.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="727" cy="90" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="727" y="98.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="628" y="100.5" font-size="30" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">+</text>
+<text x="400" y="163.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">N MEETS O: REACTION</text>
+<line x1="40" y1="195" x2="760" y2="195" stroke="#9EB5FA" stroke-width="2" stroke-dasharray="4 9"/>
+<circle cx="50" cy="280" r="26" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="50" y="288.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">N</text>
+<circle cx="92" cy="280" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="92" y="288.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<line x1="132" y1="280" x2="172" y2="280" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="163,273.7 172,280 163,286.3" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<circle cx="260" cy="261" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="260" y="269.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="218" cy="285" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="218" y="293.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="302" cy="285" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="302" y="293.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<line x1="365" y1="280" x2="430" y2="280" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="416.9,270.8 430,280 416.9,289.2" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<line x1="505" y1="280" x2="465" y2="280" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="474,286.3 465,280 474,273.7" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<circle cx="545" cy="280" r="26" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="545" y="288.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">N</text>
+<circle cx="587" cy="280" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="587" y="288.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="697" cy="261" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="697" y="269.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="655" cy="285" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="655" y="293.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="739" cy="285" r="26" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="739" y="293.6" font-size="24.7" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="400" y="355.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">O MEETS O: THEY BOUNCE OFF</text>
+</svg>

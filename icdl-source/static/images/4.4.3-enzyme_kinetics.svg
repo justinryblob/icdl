@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="720" height="400" fill="#FFFFFF"/>
+<polyline points="90,20 90,330 685,330" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="387.5" y="386.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">SUBSTRATE CONCENTRATION</text>
+<text x="62" y="281.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 62 275)">RATE</text>
+<polyline points="90,330 96.6,303 103.2,281 109.8,262.6 116.4,247.1 123.1,233.7 129.7,222.2 136.3,212.1 142.9,203.1 149.5,195.2 156.1,188.1 162.7,181.7 169.3,176 175.9,170.7 182.6,165.9 189.2,161.5 195.8,157.5 202.4,153.7 209,150.3 215.6,147.1 222.2,144.1 228.8,141.3 235.4,138.7 242.1,136.2 248.7,134 255.3,131.8 261.9,129.8 268.5,127.8 275.1,126 281.7,124.3 288.3,122.6 294.9,121.1 301.6,119.6 308.2,118.2 314.8,116.9 321.4,115.6 328,114.3 334.6,113.2 341.2,112.1 347.8,111 354.4,109.9 361.1,109 367.7,108 374.3,107.1 380.9,106.2 387.5,105.4 394.1,104.5 400.7,103.8 407.3,103 413.9,102.3 420.6,101.6 427.2,100.9 433.8,100.2 440.4,99.6 447,98.9 453.6,98.3 460.2,97.8 466.8,97.2 473.4,96.6 480.1,96.1 486.7,95.6 493.3,95.1 499.9,94.6 506.5,94.1 513.1,93.7 519.7,93.2 526.3,92.8 532.9,92.4 539.6,91.9 546.2,91.5 552.8,91.1 559.4,90.8 566,90.4 572.6,90 579.2,89.7 585.8,89.3 592.4,89 599.1,88.6 605.7,88.3 612.3,88 618.9,87.7 625.5,87.4 632.1,87.1 638.7,86.8 645.3,86.5 651.9,86.2 658.6,86 665.2,85.7 671.8,85.4 678.4,85.2 685,84.9" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<line x1="90" y1="60.4" x2="685" y2="60.4" stroke="#6D90F8" stroke-width="3" stroke-dasharray="5 9"/>
+<text x="80" y="66.7" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">V<tspan font-size="13" dy="5">max</tspan></text>
+<polyline points="90,195.2 149.5,195.2 149.5,330" fill="none" stroke="#6D90F8" stroke-width="3" stroke-dasharray="4 8"/>
+<text x="80" y="201.5" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">½V<tspan font-size="13" dy="5">max</tspan></text>
+<circle cx="149.5" cy="195.2" r="8" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<text x="149.5" y="359" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">K<tspan font-size="14" dy="5">m</tspan></text>
+<text x="476.8" y="142.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">every active site busy</text>
+</svg>

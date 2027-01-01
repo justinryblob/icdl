@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="760" height="380" fill="#FFFFFF"/>
+<rect x="8" y="8" width="744" height="364" rx="16" fill="#FFFFFF" stroke="#9EB5FA" stroke-width="4"/>
+<text x="380" y="46.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">SURROUNDINGS</text>
+<rect x="287" y="150" width="186" height="158" rx="8" fill="#DCE5FE" stroke="none" stroke-width="0"/>
+<path d="M277,90 L285,96 V300 Q285,310 295,310 H465 Q475,310 475,300 V96 L483,90" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="380" y="237" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">SYSTEM</text>
+<line x1="60" y1="180" x2="262" y2="180" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="248.9,170.8 262,180 248.9,189.2" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="150" y="158.7" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">+ q, heat in</text>
+<line x1="262" y1="270" x2="60" y2="270" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="73.1,279.2 60,270 73.1,260.8" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="150" y="304.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">− q, heat out</text>
+<line x1="700" y1="180" x2="498" y2="180" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="511.1,189.2 498,180 511.1,170.8" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="605" y="158.7" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">+ w, work in</text>
+<line x1="498" y1="270" x2="700" y2="270" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="686.9,260.8 700,270 686.9,279.2" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="605" y="304.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">− w, work out</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="700" height="400" fill="#FFFFFF"/>
+<polyline points="85,20 85,330 665,330" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="50" y="183.4" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">ln k</text>
+<text x="375" y="366.4" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1/T</text>
+<line x1="131.4" y1="51" x2="624.4" y2="292.8" stroke="#3D6CF6" stroke-width="5.5"/>
+<circle cx="205.4" cy="81.1" r="8" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<circle cx="303.9" cy="141.8" r="8" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<circle cx="402.6" cy="177.8" r="8" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<circle cx="501.1" cy="237" r="8" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<circle cx="585" cy="270.4" r="8" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="328.6,147.7 328.6,210.3 456.2,210.3" fill="none" stroke="#6D90F8" stroke-width="3" stroke-dasharray="4 8"/>
+<text x="430" y="137.7" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">slope = −Eₐ/R</text>
+<text x="95" y="363.6" font-size="16" font-weight="600" text-anchor="start" letter-spacing="1.6" fill="#3D6CF6">HOT</text>
+<text x="660" y="363.6" font-size="16" font-weight="600" text-anchor="end" letter-spacing="1.6" fill="#3D6CF6">COLD</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="720" height="360" fill="#FFFFFF"/>
+<rect x="20" y="30" width="190" height="66" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="115" y="71.4" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C + O₂</text>
+<rect x="500" y="30" width="200" height="66" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="600" y="71.4" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">CO + ½O₂</text>
+<rect x="265" y="270" width="190" height="66" rx="10" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<text x="360" y="312.1" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">CO₂</text>
+<line x1="222" y1="63" x2="488" y2="63" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="474.9,53.8 488,63 474.9,72.2" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="355" y="43" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">ΔH = −110.5 kJ</text>
+<line x1="130" y1="108" x2="262" y2="262" stroke="#6D90F8" stroke-width="6"/>
+<polyline points="260.4,246.1 262,262 246.5,258" fill="none" stroke="#6D90F8" stroke-width="6"/>
+<text x="178" y="207" font-size="20" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">−393.5</text>
+<line x1="458" y1="262" x2="590" y2="108" stroke="#6D90F8" stroke-width="6"/>
+<polyline points="574.5,112 590,108 588.4,123.9" fill="none" stroke="#6D90F8" stroke-width="6"/>
+<text x="544" y="207" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">+283.0</text>
+<text x="360" y="156.7" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">−393.5 + 283.0</text>
+<text x="360" y="183.7" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">= −110.5</text>
+</svg>

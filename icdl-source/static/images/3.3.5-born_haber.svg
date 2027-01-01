@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="820" height="560" fill="#FFFFFF"/>
+<line x1="40" y1="545" x2="40" y2="15" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="32.5,25.6 40,15 47.5,25.6" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="16" y="285.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 16 280)">ENTHALPY</text>
+<line x1="80" y1="321.8" x2="330" y2="321.8" stroke="#3D6CF6" stroke-width="5"/>
+<text x="88" y="309.1" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Na(s) + ½Cl₂(g)</text>
+<line x1="190" y1="280.6" x2="440" y2="280.6" stroke="#3D6CF6" stroke-width="5"/>
+<text x="198" y="267.9" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Na(g) + ½Cl₂(g)</text>
+<line x1="300" y1="89.6" x2="560" y2="89.6" stroke="#3D6CF6" stroke-width="5"/>
+<text x="308" y="76.9" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Na⁺(g) + e⁻ + ½Cl₂(g)</text>
+<line x1="410" y1="43" x2="790" y2="43" stroke="#3D6CF6" stroke-width="5"/>
+<text x="418" y="30.3" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Na⁺(g) + e⁻ + Cl(g)</text>
+<line x1="540" y1="177.4" x2="790" y2="177.4" stroke="#3D6CF6" stroke-width="5"/>
+<text x="556" y="164.7" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Na⁺(g) + Cl⁻(g)</text>
+<line x1="80" y1="480" x2="790" y2="480" stroke="#3D6CF6" stroke-width="5"/>
+<text x="88" y="506.3" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">NaCl(s)</text>
+<line x1="290" y1="318.8" x2="290" y2="285.6" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="282.5,296.2 290,285.6 297.5,296.2" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="302" y="307.5" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">+107</text>
+<line x1="415" y1="277.6" x2="415" y2="94.6" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="407.5,105.3 415,94.6 422.5,105.3" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="427" y="191.4" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">+496</text>
+<line x1="545" y1="86.6" x2="545" y2="48" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="537.5,58.7 545,48 552.5,58.7" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="557" y="72.6" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">+121</text>
+<line x1="770" y1="46" x2="770" y2="172.4" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="777.5,161.7 770,172.4 762.5,161.7" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="758" y="116.5" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">−349</text>
+<line x1="720" y1="180.4" x2="720" y2="475" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="727.5,464.4 720,475 712.5,464.4" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="708" y="335" font-size="18" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">−786 lattice</text>
+<line x1="130" y1="324.8" x2="130" y2="475" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="137.5,464.4 130,475 122.5,464.4" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="142" y="407.2" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">−411</text>
+</svg>

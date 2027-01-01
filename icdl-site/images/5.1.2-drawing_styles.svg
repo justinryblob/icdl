@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 530" width="820" height="530" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="820" height="530" fill="#FFFFFF"/>
+<line x1="95" y1="107.9" x2="95" y2="80.1" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="95" y1="142.1" x2="95" y2="169.9" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="106.8" y1="125" x2="155.2" y2="125" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="167" y1="107.9" x2="167" y2="80.1" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="167" y1="142.1" x2="167" y2="169.9" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="178.8" y1="125" x2="227.2" y2="125" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="239" y1="107.9" x2="239" y2="80.1" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="239" y1="142.1" x2="239" y2="169.9" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="250.8" y1="125" x2="299.2" y2="125" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="311" y1="107.9" x2="311" y2="80.1" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="311" y1="142.1" x2="311" y2="169.9" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="83.2" y1="125" x2="44.8" y2="125" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="322.8" y1="125" x2="361.2" y2="125" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="155.9" y1="56.1" x2="130.1" y2="39.9" stroke="#3D6CF6" stroke-width="4"/>
+<text x="95" y="132.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="95" y="70.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="95" y="194.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="167" y="132.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="167" y="70.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="167" y="194.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="239" y="132.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="239" y="70.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="239" y="194.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="311" y="132.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="311" y="70.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="311" y="194.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="33" y="132.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="373" y="132.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="119" y="40.7" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="203" y="240.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">FULL STRUCTURAL</text>
+<text x="620" y="134.8" font-size="28" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">CH₃CH(OH)CH₂CH₃</text>
+<text x="620" y="240.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">CONDENSED</text>
+<polyline points="120,420 173.7,389 227.4,420 281.1,389" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<line x1="173.7" y1="389" x2="173.7" y2="346.3" stroke="#3D6CF6" stroke-width="5"/>
+<text x="164.3" y="336.1" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" fill="#3D6CF6">OH</text>
+<text x="203" y="505.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">SKELETAL</text>
+<line x1="610" y1="385" x2="610" y2="330.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="610" y1="385" x2="557.9" y2="417.1" stroke="#3D6CF6" stroke-width="4"/>
+<polygon points="610,385 666.7,408 670.4,394.5" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="1"/>
+<line x1="610.8" y1="390" x2="614.2" y2="387.8" stroke="#3D6CF6" stroke-width="3"/>
+<line x1="614.9" y1="398.4" x2="620" y2="395.2" stroke="#3D6CF6" stroke-width="3"/>
+<line x1="619.1" y1="406.8" x2="625.8" y2="402.5" stroke="#3D6CF6" stroke-width="3"/>
+<line x1="623.2" y1="415.1" x2="631.7" y2="409.8" stroke="#3D6CF6" stroke-width="3"/>
+<line x1="627.3" y1="423.5" x2="637.5" y2="417.1" stroke="#3D6CF6" stroke-width="3"/>
+<line x1="631.5" y1="431.9" x2="643.3" y2="424.4" stroke="#3D6CF6" stroke-width="3"/>
+<text x="601.4" y="320.4" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" fill="#3D6CF6">OH</text>
+<text x="553.6" y="433.4" font-size="24" font-weight="700" text-anchor="end" letter-spacing="0" fill="#3D6CF6">CH₃CH₂</text>
+<text x="673.4" y="413.4" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" fill="#3D6CF6">CH₃</text>
+<text x="650" y="456.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="620" y="505.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">WEDGE AND DASH (3D)</text>
+<line x1="20" y1="262" x2="800" y2="262" stroke="#9EB5FA" stroke-width="2" stroke-dasharray="4 9"/>
+<line x1="410" y1="20" x2="410" y2="510" stroke="#9EB5FA" stroke-width="2" stroke-dasharray="4 9"/>
+</svg>
