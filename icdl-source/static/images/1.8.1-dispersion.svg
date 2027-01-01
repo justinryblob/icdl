@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 500" width="730" height="500" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="730" height="500" fill="#FFFFFF"/>
+<ellipse cx="395" cy="85" rx="78" ry="62" fill="#DCE5FE" stroke="none" stroke-width="4" transform="rotate(0 395 85)"/>
+<circle cx="395" cy="85" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="387.5" y1="85" x2="402.5" y2="85" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="395" y1="77.5" x2="395" y2="92.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<ellipse cx="610" cy="85" rx="78" ry="62" fill="#DCE5FE" stroke="none" stroke-width="4" transform="rotate(0 610 85)"/>
+<circle cx="610" cy="85" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="602.5" y1="85" x2="617.5" y2="85" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="610" y1="77.5" x2="610" y2="92.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="20" y="93.4" font-size="24" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">1.</text>
+<text x="52" y="92" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Even clouds</text>
+<ellipse cx="379" cy="245" rx="78" ry="62" fill="#DCE5FE" stroke="none" stroke-width="4" transform="rotate(0 379 245)"/>
+<ellipse cx="359.8" cy="245" rx="38" ry="46" fill="#9EB5FA" stroke="none" stroke-width="4" transform="rotate(0 359.8 245)"/>
+<circle cx="395" cy="245" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="387.5" y1="245" x2="402.5" y2="245" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="395" y1="237.5" x2="395" y2="252.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="295" y="203.7" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">δ−</text>
+<text x="471" y="203.7" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">δ+</text>
+<ellipse cx="610" cy="245" rx="78" ry="62" fill="#DCE5FE" stroke="none" stroke-width="4" transform="rotate(0 610 245)"/>
+<circle cx="610" cy="245" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="602.5" y1="245" x2="617.5" y2="245" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="610" y1="237.5" x2="610" y2="252.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="20" y="253.4" font-size="24" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">2.</text>
+<text x="52" y="252" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">A random shift</text>
+<ellipse cx="379" cy="405" rx="78" ry="62" fill="#DCE5FE" stroke="none" stroke-width="4" transform="rotate(0 379 405)"/>
+<ellipse cx="359.8" cy="405" rx="38" ry="46" fill="#9EB5FA" stroke="none" stroke-width="4" transform="rotate(0 359.8 405)"/>
+<circle cx="395" cy="405" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="387.5" y1="405" x2="402.5" y2="405" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="395" y1="397.5" x2="395" y2="412.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="295" y="363.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">δ−</text>
+<text x="471" y="363.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">δ+</text>
+<ellipse cx="594" cy="405" rx="78" ry="62" fill="#DCE5FE" stroke="none" stroke-width="4" transform="rotate(0 594 405)"/>
+<ellipse cx="574.8" cy="405" rx="38" ry="46" fill="#9EB5FA" stroke="none" stroke-width="4" transform="rotate(0 574.8 405)"/>
+<circle cx="610" cy="405" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="602.5" y1="405" x2="617.5" y2="405" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="610" y1="397.5" x2="610" y2="412.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="510" y="363.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">δ−</text>
+<text x="686" y="363.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">δ+</text>
+<text x="20" y="413.4" font-size="24" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">3.</text>
+<text x="52" y="412" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">The neighbour follows</text>
+<line x1="475" y1="405" x2="498" y2="405" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="491.4,400.4 498,405 491.4,409.6" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="481.6,409.6 475,405 481.6,400.4" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+</svg>

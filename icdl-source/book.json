@@ -9,63 +9,458 @@
       "chapters": [
         {
           "id": "1.1",
-          "title": "Why Do Atoms Bond?",
+          "title": "What Is an Atom Made Of?",
           "lessons": [
-            { "id": "1.1", "title": "Why Do Atoms Bond?", "file": "unit-1/1-1.md" }
+            { "id": "1.1.1", "title": "Protons, Neutrons and Electrons", "file": "unit-1/1-1-1.md" },
+            { "id": "1.1.2", "title": "Atomic Number, Mass Number and Isotopes", "file": "unit-1/1-1-2.md" },
+            { "id": "1.1.3", "title": "Ions, and Average Atomic Mass", "file": "unit-1/1-1-3.md" }
           ]
         },
         {
           "id": "1.2",
-          "title": "Electronegativity and the Truth of Bonding",
+          "title": "How We Learned What Atoms Look Like",
           "lessons": [
-            { "id": "1.2.1", "title": "Definition and Explanation", "file": "unit-1/1-2-1.md" },
-            { "id": "1.2.2", "title": "Electronegativity in Bonding", "file": "unit-1/1-2-2.md" },
-            { "id": "1.2.3", "title": "Dipping into Dipoles" }
+            { "id": "1.2.1", "title": "Dalton, Thomson and the Electron", "file": "unit-1/1-2-1.md" },
+            { "id": "1.2.2", "title": "Rutherford’s Gold Foil", "file": "unit-1/1-2-2.md" },
+            { "id": "1.2.3", "title": "Atomic Spectra and the Bohr Model", "file": "unit-1/1-2-3.md" },
+            { "id": "1.2.4", "title": "Where the Classical Atom Fails", "file": "unit-1/1-2-4.md" }
           ]
         },
         {
           "id": "1.3",
           "title": "The Quantum Atom",
           "lessons": [
-            { "id": "1.3.1", "title": "Where the Classical Atom Fails", "file": "unit-1/1-3-1.md" },
+            { "id": "1.3.1", "title": "Wave-Particle Duality", "file": "unit-1/1-3-1.md" },
             { "id": "1.3.2", "title": "Solving the Issues", "file": "unit-1/1-3-2.md" },
-            { "id": "1.3.3", "title": "Wave-Particle Duality", "file": "unit-1/1-3-3.md" },
+            { "id": "1.3.3", "title": "Quantum Numbers", "file": "unit-1/1-3-3.md" },
             { "id": "1.3.4", "title": "But Wait, There’s More!", "file": "unit-1/1-3-4.md" }
           ]
         },
         {
           "id": "1.4",
-          "title": "The Shape of Orbitals",
+          "title": "Orbitals and Electron Configurations",
           "lessons": [
             { "id": "1.4.1", "title": "Fuzzy Clouds! (of Probability)", "file": "unit-1/1-4-1.md" },
             { "id": "1.4.2", "title": "How to Build an Atom", "file": "unit-1/1-4-2.md" },
-            { "id": "1.4.3", "title": "Orbital Notations", "file": "unit-1/1-4-3.md" }
+            { "id": "1.4.3", "title": "Orbital Notations", "file": "unit-1/1-4-3.md" },
+            { "id": "1.4.4", "title": "Exceptions, and the Configurations of Ions", "file": "unit-1/1-4-4.md" }
           ]
         },
         {
           "id": "1.5",
-          "title": "From Orbitals to Bonds and Beyond",
+          "title": "The Periodic Table and Its Trends",
           "lessons": [
-            { "id": "1.5.1", "title": "When Clouds Collide", "file": "unit-1/1-5-1.md" },
-            { "id": "1.5.2", "title": "VSEPR Theory", "file": "unit-1/1-5-2.md" },
-            { "id": "1.5.3", "title": "Geometry of a Bond", "file": "unit-1/1-5-3.md" },
-            { "id": "1.5.4", "title": "Hybridization, A Useful Lie", "file": "unit-1/1-5-4.md" }
+            { "id": "1.5.1", "title": "The Orbital Map and Other Terminology", "file": "unit-1/1-5-1.md" },
+            { "id": "1.5.2", "title": "Shielding and Effective Nuclear Charge", "file": "unit-1/1-5-2.md" },
+            { "id": "1.5.3", "title": "Atomic and Ionic Radii", "file": "unit-1/1-5-3.md" },
+            { "id": "1.5.4", "title": "Ionization Energy and Electron Affinity", "file": "unit-1/1-5-4.md" },
+            { "id": "1.5.5", "title": "Electronegativity", "file": "unit-1/1-5-5.md" }
           ]
         },
         {
           "id": "1.6",
-          "title": "Properties of Elements, Relooked",
+          "title": "Why Atoms Bond",
           "lessons": [
-            { "id": "1.6.1", "title": "The Orbital Map and Other Terminology", "file": "unit-1/1-6-1.md" },
-            { "id": "1.6.2", "title": "Atomic and Ionic Radii", "file": "unit-1/1-6-2.md" },
-            { "id": "1.6.3", "title": "Other Intermolecular Forces" }
+            { "id": "1.6.1", "title": "Why Do Atoms Bond?", "file": "unit-1/1-6-1.md" },
+            { "id": "1.6.2", "title": "Bond Length and Bond Energy", "file": "unit-1/1-6-2.md" },
+            { "id": "1.6.3", "title": "Electronegativity in Bonding", "file": "unit-1/1-6-3.md" },
+            { "id": "1.6.4", "title": "Dipping into Dipoles", "file": "unit-1/1-6-4.md" }
           ]
         },
         {
           "id": "1.7",
-          "title": "The Other Subatomic Particles",
+          "title": "Modelling Molecules",
           "lessons": [
-            { "id": "1.7", "title": "The Other Subatomic Particles" }
+            { "id": "1.7.1", "title": "Lewis Structures", "file": "unit-1/1-7-1.md" },
+            { "id": "1.7.2", "title": "Formal Charge, Resonance and Octet Exceptions", "file": "unit-1/1-7-2.md" },
+            { "id": "1.7.3", "title": "VSEPR Theory", "file": "unit-1/1-7-3.md" },
+            { "id": "1.7.4", "title": "Molecular Polarity", "file": "unit-1/1-7-4.md" },
+            { "id": "1.7.5", "title": "When Clouds Collide", "file": "unit-1/1-7-5.md" },
+            { "id": "1.7.6", "title": "Geometry of a Bond", "file": "unit-1/1-7-6.md" },
+            { "id": "1.7.7", "title": "Hybridization, A Useful Lie", "file": "unit-1/1-7-7.md" }
+          ]
+        },
+        {
+          "id": "1.8",
+          "title": "Intermolecular Forces and Properties of Matter",
+          "lessons": [
+            { "id": "1.8.1", "title": "London Dispersion and Dipole-Dipole Forces", "file": "unit-1/1-8-1.md" },
+            { "id": "1.8.2", "title": "Hydrogen Bonding", "file": "unit-1/1-8-2.md" },
+            { "id": "1.8.3", "title": "Boiling Points, Solubility and States of Matter", "file": "unit-1/1-8-3.md" },
+            { "id": "1.8.4", "title": "Giant Structures", "file": "unit-1/1-8-4.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "slug": "unit-2",
+      "title": "The Currency of Chemistry",
+      "intro": "unit-2/index.md",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "The Language of Chemistry",
+          "lessons": [
+            { "id": "2.1.1", "title": "Chemical Formulas", "file": "unit-2/2-1-1.md" },
+            { "id": "2.1.2", "title": "Naming Ionic and Covalent Compounds", "file": "unit-2/2-1-2.md" },
+            { "id": "2.1.3", "title": "The Periodic Table as a Calculator", "file": "unit-2/2-1-3.md" }
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Digging Deeper with the Mole",
+          "lessons": [
+            { "id": "2.2.1", "title": "Why Chemists Count in Moles", "file": "unit-2/2-2-1.md" },
+            { "id": "2.2.2", "title": "Molar Mass and Conversions", "file": "unit-2/2-2-2.md" },
+            { "id": "2.2.3", "title": "Percent Composition and Empirical Formulas", "file": "unit-2/2-2-3.md" }
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "Chemical Equations as Quantitative Statements",
+          "lessons": [
+            { "id": "2.3.1", "title": "Writing and Balancing Equations", "file": "unit-2/2-3-1.md" },
+            { "id": "2.3.2", "title": "Reading Coefficients as Mole Ratios", "file": "unit-2/2-3-2.md" },
+            { "id": "2.3.3", "title": "Types of Reactions", "file": "unit-2/2-3-3.md" },
+            { "id": "2.3.4", "title": "State Symbols and Net Ionic Equations", "file": "unit-2/2-3-4.md" }
+          ]
+        },
+        {
+          "id": "2.4",
+          "title": "Stoichiometry: Following the Atom’s Path",
+          "lessons": [
+            { "id": "2.4.1", "title": "The Mole-Ratio Method", "file": "unit-2/2-4-1.md" },
+            { "id": "2.4.2", "title": "Limiting and Excess Reagents", "file": "unit-2/2-4-2.md" },
+            { "id": "2.4.3", "title": "Theoretical, Actual and Percent Yield", "file": "unit-2/2-4-3.md" }
+          ]
+        },
+        {
+          "id": "2.5",
+          "title": "Solutions and Solubility",
+          "lessons": [
+            { "id": "2.5.1", "title": "What Dissolves, and Why", "file": "unit-2/2-5-1.md" },
+            { "id": "2.5.2", "title": "Solubility Rules and Precipitation", "file": "unit-2/2-5-2.md" },
+            { "id": "2.5.3", "title": "Electrolytes and Conductivity", "file": "unit-2/2-5-3.md" }
+          ]
+        },
+        {
+          "id": "2.6",
+          "title": "Concentrations, Molarity and Dilution",
+          "lessons": [
+            { "id": "2.6.1", "title": "Molarity and Other Concentration Units", "file": "unit-2/2-6-1.md" },
+            { "id": "2.6.2", "title": "Preparing and Diluting Solutions", "file": "unit-2/2-6-2.md" },
+            { "id": "2.6.3", "title": "Stoichiometry in Solution, and Titration", "file": "unit-2/2-6-3.md" }
+          ]
+        },
+        {
+          "id": "2.7",
+          "title": "Gases and the Ideal Gas Law",
+          "lessons": [
+            { "id": "2.7.1", "title": "Pressure, Volume, Temperature and the Gas Laws", "file": "unit-2/2-7-1.md" },
+            { "id": "2.7.2", "title": "The Ideal Gas Law and Molar Volume", "file": "unit-2/2-7-2.md" },
+            { "id": "2.7.3", "title": "Gas Mixtures and Partial Pressures", "file": "unit-2/2-7-3.md" },
+            { "id": "2.7.4", "title": "Kinetic Molecular Theory and Real Gases", "file": "unit-2/2-7-4.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "slug": "unit-3",
+      "title": "The Theory of Thermodynamics",
+      "intro": "unit-3/index.md",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "Energy and Stability",
+          "lessons": [
+            { "id": "3.1.1", "title": "Kinetic and Potential Energy of Particles", "file": "unit-3/3-1-1.md" },
+            { "id": "3.1.2", "title": "Systems, Surroundings and the First Law", "file": "unit-3/3-1-2.md" },
+            { "id": "3.1.3", "title": "Exothermic and Endothermic Changes", "file": "unit-3/3-1-3.md" }
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "What Is Heat, Really?",
+          "lessons": [
+            { "id": "3.2.1", "title": "Temperature versus Heat", "file": "unit-3/3-2-1.md" },
+            { "id": "3.2.2", "title": "Specific Heat Capacity", "file": "unit-3/3-2-2.md" },
+            { "id": "3.2.3", "title": "Calorimetry", "file": "unit-3/3-2-3.md" },
+            { "id": "3.2.4", "title": "Heating Curves and Phase Changes", "file": "unit-3/3-2-4.md" }
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "Enthalpy: Tracking the Universe",
+          "lessons": [
+            { "id": "3.3.1", "title": "Enthalpy Change and Enthalpy Diagrams", "file": "unit-3/3-3-1.md" },
+            { "id": "3.3.2", "title": "Standard Enthalpies of Formation and Combustion", "file": "unit-3/3-3-2.md" },
+            { "id": "3.3.3", "title": "Hess’s Law", "file": "unit-3/3-3-3.md" },
+            { "id": "3.3.4", "title": "Enthalpy from Bond Energies", "file": "unit-3/3-3-4.md" },
+            { "id": "3.3.5", "title": "Lattice Enthalpy and the Born-Haber Cycle", "file": "unit-3/3-3-5.md" }
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "Entropy and Why Everything Happens",
+          "lessons": [
+            { "id": "3.4.1", "title": "Microstates: Counting the Ways", "file": "unit-3/3-4-1.md" },
+            { "id": "3.4.2", "title": "Predicting the Sign of ΔS", "file": "unit-3/3-4-2.md" },
+            { "id": "3.4.3", "title": "Calculating ΔS", "file": "unit-3/3-4-3.md" }
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "The Second Law of Thermodynamics",
+          "lessons": [
+            { "id": "3.5.1", "title": "Entropy of the Universe", "file": "unit-3/3-5-1.md" },
+            { "id": "3.5.2", "title": "Why Heat Flows, and Why Time Has a Direction", "file": "unit-3/3-5-2.md" },
+            { "id": "3.5.3", "title": "Reversible Processes and Heat Engines", "file": "unit-3/3-5-3.md" }
+          ]
+        },
+        {
+          "id": "3.6",
+          "title": "Gibbs Free Energy and the Bigger Picture",
+          "lessons": [
+            { "id": "3.6.1", "title": "ΔG = ΔH − TΔS", "file": "unit-3/3-6-1.md" },
+            { "id": "3.6.2", "title": "Spontaneity and the Switching Temperature", "file": "unit-3/3-6-2.md" },
+            { "id": "3.6.3", "title": "Coupled Reactions and Life", "file": "unit-3/3-6-3.md" },
+            { "id": "3.6.4", "title": "ΔG and the Equilibrium Constant", "file": "unit-3/3-6-4.md" }
+          ]
+        },
+        {
+          "id": "3.7",
+          "title": "Putting Energy to Work",
+          "lessons": [
+            { "id": "3.7.1", "title": "Fuels, Energy Density and Efficiency", "file": "unit-3/3-7-1.md" },
+            { "id": "3.7.2", "title": "Problems That Combine Everything", "file": "unit-3/3-7-2.md" },
+            { "id": "3.7.3", "title": "“Spontaneous”, “Stable” and “Fast”", "file": "unit-3/3-7-3.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "slug": "unit-4",
+      "title": "The Rhythm of Reactions",
+      "intro": "unit-4/index.md",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Why Reactions Take Time",
+          "lessons": [
+            { "id": "4.1.1", "title": "Measuring the Rate of Reaction", "file": "unit-4/4-1-1.md" },
+            { "id": "4.1.2", "title": "Collision Theory", "file": "unit-4/4-1-2.md" },
+            { "id": "4.1.3", "title": "Factors That Change the Rate", "file": "unit-4/4-1-3.md" }
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "The Barrier Between Reactants and Products",
+          "lessons": [
+            { "id": "4.2.1", "title": "Activation Energy and the Transition State", "file": "unit-4/4-2-1.md" },
+            { "id": "4.2.2", "title": "Reaction Energy Profiles", "file": "unit-4/4-2-2.md" },
+            { "id": "4.2.3", "title": "The Arrhenius Equation", "file": "unit-4/4-2-3.md" }
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "Rate Laws and Reaction Mechanisms",
+          "lessons": [
+            { "id": "4.3.1", "title": "Rate Laws and Reaction Order", "file": "unit-4/4-3-1.md" },
+            { "id": "4.3.2", "title": "Integrated Rate Laws and Half-Life", "file": "unit-4/4-3-2.md" },
+            { "id": "4.3.3", "title": "Elementary Steps and the Rate-Determining Step", "file": "unit-4/4-3-3.md" },
+            { "id": "4.3.4", "title": "Finding a Mechanism from Data", "file": "unit-4/4-3-4.md" }
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "A Cascade of Catalysts",
+          "lessons": [
+            { "id": "4.4.1", "title": "How Catalysts Lower the Barrier", "file": "unit-4/4-4-1.md" },
+            { "id": "4.4.2", "title": "Homogeneous and Heterogeneous Catalysis", "file": "unit-4/4-4-2.md" },
+            { "id": "4.4.3", "title": "Enzymes", "file": "unit-4/4-4-3.md" }
+          ]
+        },
+        {
+          "id": "4.5",
+          "title": "Equilibrium",
+          "lessons": [
+            { "id": "4.5.1", "title": "Reversible Reactions and Dynamic Equilibrium", "file": "unit-4/4-5-1.md" },
+            { "id": "4.5.2", "title": "The Constant K and the Quotient Q", "file": "unit-4/4-5-2.md" },
+            { "id": "4.5.3", "title": "Le Chatelier’s Principle", "file": "unit-4/4-5-3.md" },
+            { "id": "4.5.4", "title": "ICE Tables", "file": "unit-4/4-5-4.md" },
+            { "id": "4.5.5", "title": "K, ΔG and Temperature", "file": "unit-4/4-5-5.md" }
+          ]
+        },
+        {
+          "id": "4.6",
+          "title": "Acids and Bases",
+          "lessons": [
+            { "id": "4.6.1", "title": "Brønsted-Lowry and Lewis Definitions", "file": "unit-4/4-6-1.md" },
+            { "id": "4.6.2", "title": "The pH Scale, and Strong versus Weak", "file": "unit-4/4-6-2.md" },
+            { "id": "4.6.3", "title": "Ka, Kb and Weak Acid Calculations", "file": "unit-4/4-6-3.md" },
+            { "id": "4.6.4", "title": "Buffers", "file": "unit-4/4-6-4.md" },
+            { "id": "4.6.5", "title": "Titration Curves and Indicators", "file": "unit-4/4-6-5.md" },
+            { "id": "4.6.6", "title": "Solubility Equilibria", "file": "unit-4/4-6-6.md" }
+          ]
+        },
+        {
+          "id": "4.7",
+          "title": "Entering Electrochemistry",
+          "lessons": [
+            { "id": "4.7.1", "title": "Oxidation, Reduction and Oxidation States", "file": "unit-4/4-7-1.md" },
+            { "id": "4.7.2", "title": "Balancing Redox Equations", "file": "unit-4/4-7-2.md" },
+            { "id": "4.7.3", "title": "Galvanic Cells and Electrode Potentials", "file": "unit-4/4-7-3.md" },
+            { "id": "4.7.4", "title": "The Nernst Equation, and E, K and ΔG", "file": "unit-4/4-7-4.md" },
+            { "id": "4.7.5", "title": "Electrolysis, Batteries and Corrosion", "file": "unit-4/4-7-5.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "unit-5",
+      "title": "The Objective of Organics",
+      "intro": "unit-5/index.md",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Carbon’s Bonding Toolkit",
+          "lessons": [
+            { "id": "5.1.1", "title": "Why Carbon?", "file": "unit-5/5-1-1.md" },
+            { "id": "5.1.2", "title": "Drawing Organic Molecules", "file": "unit-5/5-1-2.md" },
+            { "id": "5.1.3", "title": "Functional Groups at a Glance", "file": "unit-5/5-1-3.md" }
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "Hydrocarbons and Their Reactions",
+          "lessons": [
+            { "id": "5.2.1", "title": "Alkanes", "file": "unit-5/5-2-1.md" },
+            { "id": "5.2.2", "title": "Structural Isomers", "file": "unit-5/5-2-2.md" },
+            { "id": "5.2.3", "title": "Combustion and Free-Radical Substitution", "file": "unit-5/5-2-3.md" }
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "Nomenclature and Naming Conventions",
+          "lessons": [
+            { "id": "5.3.1", "title": "Naming Alkanes and Branched Chains", "file": "unit-5/5-3-1.md" },
+            { "id": "5.3.2", "title": "Naming Alkenes, Alkynes, Halides and Alcohols", "file": "unit-5/5-3-2.md" },
+            { "id": "5.3.3", "title": "Naming with Several Functional Groups", "file": "unit-5/5-3-3.md" }
+          ]
+        },
+        {
+          "id": "5.4",
+          "title": "Turn Up the Stereo(Chemistry)",
+          "lessons": [
+            { "id": "5.4.1", "title": "Cis-Trans Isomerism", "file": "unit-5/5-4-1.md" },
+            { "id": "5.4.2", "title": "Chirality and Enantiomers", "file": "unit-5/5-4-2.md" },
+            { "id": "5.4.3", "title": "R/S Configuration and Optical Activity", "file": "unit-5/5-4-3.md" },
+            { "id": "5.4.4", "title": "Why Shape Matters", "file": "unit-5/5-4-4.md" }
+          ]
+        },
+        {
+          "id": "5.5",
+          "title": "Alkenes, Alkynes and Aromatics",
+          "lessons": [
+            { "id": "5.5.1", "title": "Addition Reactions of Alkenes", "file": "unit-5/5-5-1.md" },
+            { "id": "5.5.2", "title": "Alkynes and Their Reactions", "file": "unit-5/5-5-2.md" },
+            { "id": "5.5.3", "title": "Benzene and Aromaticity", "file": "unit-5/5-5-3.md" },
+            { "id": "5.5.4", "title": "Electrophilic Aromatic Substitution", "file": "unit-5/5-5-4.md" }
+          ]
+        },
+        {
+          "id": "5.6",
+          "title": "Reactions of Functional Groups",
+          "lessons": [
+            { "id": "5.6.1", "title": "Halogenoalkanes: Substitution and Elimination", "file": "unit-5/5-6-1.md" },
+            { "id": "5.6.2", "title": "Alcohols", "file": "unit-5/5-6-2.md" },
+            { "id": "5.6.3", "title": "Aldehydes and Ketones", "file": "unit-5/5-6-3.md" },
+            { "id": "5.6.4", "title": "Carboxylic Acids, Esters and Amides", "file": "unit-5/5-6-4.md" },
+            { "id": "5.6.5", "title": "Amines", "file": "unit-5/5-6-5.md" }
+          ]
+        },
+        {
+          "id": "5.7",
+          "title": "Predicting Molecules",
+          "lessons": [
+            { "id": "5.7.1", "title": "Curly Arrows", "file": "unit-5/5-7-1.md" },
+            { "id": "5.7.2", "title": "Planning Multi-Step Synthesis", "file": "unit-5/5-7-2.md" },
+            { "id": "5.7.3", "title": "Reading Spectra", "file": "unit-5/5-7-3.md" },
+            { "id": "5.7.4", "title": "Polymers and the Molecules of Life", "file": "unit-5/5-7-4.md" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "unit-6",
+      "title": "The End of Everything (But Not Really, It’s Just Hard Making Alliteration Titles)",
+      "intro": "unit-6/index.md",
+      "chapters": [
+        {
+          "id": "6.1",
+          "title": "Reviewing the Architecture of Atoms",
+          "lessons": [
+            { "id": "6.1", "title": "Reviewing the Architecture of Atoms", "file": "unit-6/6-1.md" }
+          ]
+        },
+        {
+          "id": "6.2",
+          "title": "Reviewing the Currency of Chemistry",
+          "lessons": [
+            { "id": "6.2", "title": "Reviewing the Currency of Chemistry", "file": "unit-6/6-2.md" }
+          ]
+        },
+        {
+          "id": "6.3",
+          "title": "Reviewing the Theory of Thermodynamics",
+          "lessons": [
+            { "id": "6.3", "title": "Reviewing the Theory of Thermodynamics", "file": "unit-6/6-3.md" }
+          ]
+        },
+        {
+          "id": "6.4",
+          "title": "Reviewing the Rhythm of Reactions",
+          "lessons": [
+            { "id": "6.4", "title": "Reviewing the Rhythm of Reactions", "file": "unit-6/6-4.md" }
+          ]
+        },
+        {
+          "id": "6.5",
+          "title": "Reviewing the Objective of Organics",
+          "lessons": [
+            { "id": "6.5", "title": "Reviewing the Objective of Organics", "file": "unit-6/6-5.md" }
+          ]
+        },
+        {
+          "id": "6.6",
+          "title": "Putting It All Together",
+          "lessons": [
+            { "id": "6.6.1", "title": "One Reaction, Four Lenses", "file": "unit-6/6-6-1.md" },
+            { "id": "6.6.2", "title": "Multi-Concept Practice Problems", "file": "unit-6/6-6-2.md" },
+            { "id": "6.6.3", "title": "Problem-Solving Strategies", "file": "unit-6/6-6-3.md" }
+          ]
+        },
+        {
+          "id": "6.7",
+          "title": "Case Studies and the Real World",
+          "lessons": [
+            { "id": "6.7.1", "title": "The Haber Process", "file": "unit-6/6-7-1.md" },
+            { "id": "6.7.2", "title": "Batteries and Fuel Cells", "file": "unit-6/6-7-2.md" },
+            { "id": "6.7.3", "title": "The Ozone Layer", "file": "unit-6/6-7-3.md" },
+            { "id": "6.7.4", "title": "How a Drug Is Designed and Made", "file": "unit-6/6-7-4.md" },
+            { "id": "6.7.5", "title": "Soap, Detergents, Oil and Water", "file": "unit-6/6-7-5.md" }
+          ]
+        },
+        {
+          "id": "6.8",
+          "title": "Further Reading",
+          "lessons": [
+            { "id": "6.8", "title": "Further Reading", "file": "unit-6/6-8.md" }
           ]
         }
       ]

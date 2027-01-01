@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" width="860" height="540" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="860" height="540" fill="#FFFFFF"/>
+<text x="10" y="96" font-size="17" font-weight="600" text-anchor="start" letter-spacing="1.6" fill="#3D6CF6">PRIMARY</text>
+<text x="10" y="270.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="1.6" fill="#3D6CF6">SECONDARY</text>
+<text x="10" y="445.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="1.6" fill="#3D6CF6">TERTIARY</text>
+<line x1="225" y1="71.8" x2="225" y2="53.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="212.6" y1="90" x2="179.4" y2="90" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="237.4" y1="90" x2="270.6" y2="90" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="225" y1="108.2" x2="225" y2="123.8" stroke="#3D6CF6" stroke-width="4"/>
+<text x="225" y="98.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="216.4" y="43.4" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" fill="#3D6CF6">OH</text>
+<text x="167" y="98.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="283" y="98.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="225" y="150.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<line x1="320" y1="90" x2="395" y2="90" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="384.4,82.5 395,90 384.4,97.5" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="357" y="73" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">[O]</text>
+<line x1="475.5" y1="76.8" x2="475.5" y2="55.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="484.5" y1="76.8" x2="484.5" y2="55.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="468.3" y1="102.2" x2="439.7" y2="119.8" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="491.7" y1="102.2" x2="520.3" y2="119.8" stroke="#3D6CF6" stroke-width="4"/>
+<text x="480" y="103.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="480" y="45.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="428" y="135.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="532" y="135.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<line x1="575" y1="90" x2="650" y2="90" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="639.4,82.5 650,90 639.4,97.5" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="612" y="73" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">[O]</text>
+<line x1="735.5" y1="76.8" x2="735.5" y2="55.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="744.5" y1="76.8" x2="744.5" y2="55.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="728.3" y1="102.2" x2="699.7" y2="119.8" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="751.7" y1="102.2" x2="779.1" y2="119.1" stroke="#3D6CF6" stroke-width="4"/>
+<text x="740" y="103.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="740" y="45.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="688" y="135.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="783.4" y="135.4" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" fill="#3D6CF6">OH</text>
+<text x="480" y="164.3" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">aldehyde</text>
+<text x="740" y="164.3" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">carboxylic acid</text>
+<line x1="225" y1="246.8" x2="225" y2="228.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="212.6" y1="265" x2="179.4" y2="265" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="237.4" y1="265" x2="270.6" y2="265" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="225" y1="283.2" x2="225" y2="298.8" stroke="#3D6CF6" stroke-width="4"/>
+<text x="225" y="273.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="216.4" y="218.4" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" fill="#3D6CF6">OH</text>
+<text x="167" y="273.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="283" y="273.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="225" y="325.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<line x1="320" y1="265" x2="395" y2="265" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="384.4,257.5 395,265 384.4,272.5" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="357" y="248" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">[O]</text>
+<line x1="475.5" y1="251.8" x2="475.5" y2="230.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="484.5" y1="251.8" x2="484.5" y2="230.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="468.3" y1="277.2" x2="439.7" y2="294.8" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="491.7" y1="277.2" x2="520.3" y2="294.8" stroke="#3D6CF6" stroke-width="4"/>
+<text x="480" y="278.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="480" y="220.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="428" y="310.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="532" y="310.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="480" y="339.3" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">ketone</text>
+<text x="600" y="271.6" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8">stops here</text>
+<line x1="225" y1="421.8" x2="225" y2="403.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="212.6" y1="440" x2="179.4" y2="440" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="237.4" y1="440" x2="270.6" y2="440" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="225" y1="458.2" x2="225" y2="473.8" stroke="#3D6CF6" stroke-width="4"/>
+<text x="225" y="448.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="216.4" y="393.4" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" fill="#3D6CF6">OH</text>
+<text x="167" y="448.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="283" y="448.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="225" y="500.4" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<line x1="320" y1="440" x2="395" y2="440" stroke="#9EB5FA" stroke-width="5"/>
+<polyline points="384.4,432.5 395,440 384.4,447.5" fill="none" stroke="#9EB5FA" stroke-width="5"/>
+<line x1="345" y1="424" x2="369" y2="456" stroke="#3D6CF6" stroke-width="5"/>
+<line x1="345" y1="456" x2="369" y2="424" stroke="#3D6CF6" stroke-width="5"/>
+<text x="420" y="446.6" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8">no reaction: no H on the carbon</text>
+<line x1="10" y1="182" x2="850" y2="182" stroke="#9EB5FA" stroke-width="2" stroke-dasharray="4 9"/>
+<line x1="10" y1="357" x2="850" y2="357" stroke="#9EB5FA" stroke-width="2" stroke-dasharray="4 9"/>
+</svg>

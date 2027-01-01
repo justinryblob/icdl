@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="760" height="310" fill="#FFFFFF"/>
+<line x1="174.5" y1="134.5" x2="95.5" y2="134.5" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="174.5" y1="125.5" x2="95.5" y2="125.5" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="205.5" y1="125.5" x2="284.5" y2="125.5" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="205.5" y1="134.5" x2="284.5" y2="134.5" stroke="#3D6CF6" stroke-width="4"/>
+<text x="190" y="141.9" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="80" y="141.9" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="300" y="141.9" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<line x1="165" y1="75" x2="80" y2="75" stroke="#6D90F8" stroke-width="5"/>
+<polyline points="90.6,82.5 80,75 90.6,67.5" fill="none" stroke="#6D90F8" stroke-width="5"/>
+<line x1="148" y1="64" x2="148" y2="86" stroke="#6D90F8" stroke-width="4"/>
+<line x1="215" y1="75" x2="300" y2="75" stroke="#6D90F8" stroke-width="5"/>
+<polyline points="289.4,67.5 300,75 289.4,82.5" fill="none" stroke="#6D90F8" stroke-width="5"/>
+<line x1="232" y1="64" x2="232" y2="86" stroke="#6D90F8" stroke-width="4"/>
+<text x="190" y="230.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">DIPOLES CANCEL</text>
+<text x="190" y="269" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">NONPOLAR</text>
+<line x1="555.5" y1="126.3" x2="494.5" y2="173.7" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="584.5" y1="126.3" x2="645.5" y2="173.7" stroke="#3D6CF6" stroke-width="4"/>
+<text x="570" y="126.9" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="480" y="196.9" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<text x="660" y="196.9" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<line x1="468" y1="150" x2="532" y2="100" stroke="#6D90F8" stroke-width="5"/>
+<polyline points="519,100.7 532,100 528.2,112.4" fill="none" stroke="#6D90F8" stroke-width="5"/>
+<line x1="672" y1="150" x2="608" y2="100" stroke="#6D90F8" stroke-width="5"/>
+<polyline points="611.8,112.4 608,100 621,100.7" fill="none" stroke="#6D90F8" stroke-width="5"/>
+<line x1="570" y1="82" x2="570" y2="18" stroke="#3D6CF6" stroke-width="8"/>
+<polyline points="562.5,28.6 570,18 577.5,28.6" fill="none" stroke="#3D6CF6" stroke-width="8"/>
+<line x1="558" y1="70" x2="582" y2="70" stroke="#3D6CF6" stroke-width="5"/>
+<text x="570" y="230.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">DIPOLES ADD UP</text>
+<text x="570" y="269" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">POLAR</text>
+</svg>

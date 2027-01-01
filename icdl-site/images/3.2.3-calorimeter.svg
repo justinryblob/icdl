@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="640" height="430" fill="#FFFFFF"/>
+<path d="M120,90 L150,400 H350 L380,90" fill="none" stroke="#3D6CF6" stroke-width="7"/>
+<path d="M148,90 L172,378 H328 L352,90" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<path d="M159,190 L174,374 H326 L341,190 Z" fill="#DCE5FE"/>
+<rect x="108" y="66" width="284" height="24" rx="6" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="4"/>
+<rect x="208" y="12" width="14" height="300" rx="7" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<line x1="215" y1="150" x2="215" y2="300" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="215" cy="305" r="11" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<polyline points="300,20 300,330" fill="none" stroke="#3D6CF6" stroke-width="4.5"/>
+<ellipse cx="290" cy="332" rx="34" ry="9" fill="none" stroke="#3D6CF6" stroke-width="4" transform="rotate(0 290 332)"/>
+<line x1="230" y1="30" x2="430" y2="30" stroke="#9EB5FA" stroke-width="2.5"/>
+<text x="440" y="37" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Thermometer</text>
+<line x1="400" y1="78" x2="430" y2="78" stroke="#9EB5FA" stroke-width="2.5"/>
+<text x="440" y="85" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Lid</text>
+<line x1="384" y1="150" x2="430" y2="150" stroke="#9EB5FA" stroke-width="2.5"/>
+<text x="440" y="157" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Two foam cups</text>
+<line x1="342" y1="250" x2="430" y2="250" stroke="#9EB5FA" stroke-width="2.5"/>
+<text x="440" y="257" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Solution</text>
+<line x1="334" y1="330" x2="430" y2="330" stroke="#9EB5FA" stroke-width="2.5"/>
+<text x="440" y="337" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Stirrer</text>
+</svg>

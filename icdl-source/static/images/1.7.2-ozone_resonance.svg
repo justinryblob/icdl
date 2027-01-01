@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="720" height="220" fill="#FFFFFF"/>
+<line x1="138.6" y1="98.6" x2="81.6" y2="138.8" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="133.4" y1="91.2" x2="76.4" y2="131.4" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="164" y1="94.9" x2="221" y2="135.1" stroke="#3D6CF6" stroke-width="4"/>
+<text x="150" y="96.2" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="65" y="156.2" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="235" y="156.2" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="155" cy="59" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="145" cy="59" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<text x="176" y="69.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">+</text>
+<circle cx="38" cy="140" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="38" cy="150" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="55.4" cy="170.7" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="65.2" cy="172.5" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="262" cy="150" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="262" cy="140" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="234.8" cy="172.5" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="244.6" cy="170.7" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="244.6" cy="119.3" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="234.8" cy="117.5" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<text x="267" y="125.4" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">−</text>
+<line x1="546" y1="94.9" x2="489" y2="135.1" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="576.6" y1="91.2" x2="633.6" y2="131.4" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="571.4" y1="98.6" x2="628.4" y2="138.8" stroke="#3D6CF6" stroke-width="4"/>
+<text x="560" y="96.2" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="475" y="156.2" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="645" y="156.2" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<circle cx="565" cy="59" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="555" cy="59" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<text x="586" y="69.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">+</text>
+<circle cx="448" cy="140" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="448" cy="150" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="465.4" cy="170.7" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="475.2" cy="172.5" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="475.2" cy="117.5" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="465.4" cy="119.3" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<text x="443" y="125.4" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">−</text>
+<circle cx="672" cy="150" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="672" cy="140" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="644.8" cy="172.5" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="654.6" cy="170.7" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<line x1="305" y1="120" x2="405" y2="120" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="394.4,112.5 405,120 394.4,127.5" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="315.6,127.5 305,120 315.6,112.5" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+</svg>

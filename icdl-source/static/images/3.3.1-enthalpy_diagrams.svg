@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="800" height="350" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="350" fill="#FFFFFF"/>
+<line x1="60" y1="290" x2="60" y2="25" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="52.5,35.6 60,25 67.5,35.6" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="32" y="165.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 32 160)">ENTHALPY</text>
+<line x1="90" y1="90" x2="210" y2="90" stroke="#3D6CF6" stroke-width="7"/>
+<text x="150" y="74.7" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">reactants</text>
+<line x1="235" y1="230" x2="355" y2="230" stroke="#3D6CF6" stroke-width="7"/>
+<text x="295" y="262.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">products</text>
+<line x1="210" y1="90" x2="355" y2="90" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 8"/>
+<line x1="295" y1="94" x2="295" y2="223" stroke="#6D90F8" stroke-width="5"/>
+<polyline points="302.5,212.4 295,223 287.5,212.4" fill="none" stroke="#6D90F8" stroke-width="5"/>
+<text x="308" y="167" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">ΔH &lt; 0</text>
+<text x="220" y="331.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">EXOTHERMIC</text>
+<line x1="470" y1="290" x2="470" y2="25" stroke="#3D6CF6" stroke-width="6"/>
+<polyline points="462.5,35.6 470,25 477.5,35.6" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="442" y="165.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 442 160)">ENTHALPY</text>
+<line x1="500" y1="230" x2="620" y2="230" stroke="#3D6CF6" stroke-width="7"/>
+<text x="560" y="262.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">reactants</text>
+<line x1="645" y1="90" x2="765" y2="90" stroke="#3D6CF6" stroke-width="7"/>
+<text x="705" y="74.7" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">products</text>
+<line x1="620" y1="230" x2="765" y2="230" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 8"/>
+<line x1="705" y1="226" x2="705" y2="97" stroke="#6D90F8" stroke-width="5"/>
+<polyline points="697.5,107.6 705,97 712.5,107.6" fill="none" stroke="#6D90F8" stroke-width="5"/>
+<text x="718" y="167" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">ΔH > 0</text>
+<text x="630" y="331.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">ENDOTHERMIC</text>
+</svg>

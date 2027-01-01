@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="840" height="290" fill="#FFFFFF"/>
+<line x1="165.5" y1="120.7" x2="165.5" y2="84.3" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="174.5" y1="120.7" x2="174.5" y2="84.3" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="158.1" y1="149.8" x2="126.9" y2="175.2" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="181.9" y1="149.8" x2="213.1" y2="175.2" stroke="#3D6CF6" stroke-width="4"/>
+<text x="170" y="149.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="170" y="74.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="115" y="194.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="225" y="194.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="192" y="131.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">δ+</text>
+<text x="192" y="58" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">δ−</text>
+<text x="45" y="139.1" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Nu</text>
+<text x="72" y="119.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">−</text>
+<circle cx="73" cy="135" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="73" cy="125" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<path d="M80,126 Q115,90 150,130" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<polyline points="148.7,118.1 150,130 138.3,127.1" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<path d="M184,104 Q218,90 190,68" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<polyline points="193.5,79.5 190,68 202,68.7" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<line x1="270" y1="140" x2="335" y2="140" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="324.4,132.5 335,140 324.4,147.5" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<line x1="440" y1="120.7" x2="440" y2="84.3" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="426.9" y1="140" x2="396.1" y2="140" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="430.3" y1="158.7" x2="419.7" y2="179.3" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="452.4" y1="146.8" x2="482.6" y2="163.2" stroke="#3D6CF6" stroke-width="4"/>
+<text x="440" y="149.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="440" y="74.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">O</text>
+<text x="375" y="149.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Nu</text>
+<text x="410" y="207.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="495" y="179.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="464" y="56.4" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">−</text>
+<circle cx="420" cy="60" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="420" cy="70" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="445" cy="45" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="435" cy="45" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="460" cy="70" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<circle cx="460" cy="60" r="3.2" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<text x="515" y="38.4" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H⁺</text>
+<path d="M464,60 Q488,70 506,46" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<polyline points="494.6,49.7 506,46 505.6,58" fill="none" stroke="#6D90F8" stroke-width="3.5"/>
+<line x1="560" y1="140" x2="625" y2="140" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="614.4,132.5 625,140 614.4,147.5" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<line x1="735" y1="120.7" x2="735" y2="84.3" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="721.9" y1="140" x2="691.1" y2="140" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="725.3" y1="158.7" x2="714.7" y2="179.3" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="747.4" y1="146.8" x2="777.6" y2="163.2" stroke="#3D6CF6" stroke-width="4"/>
+<text x="735" y="149.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">C</text>
+<text x="725.6" y="74.1" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0" fill="#3D6CF6">OH</text>
+<text x="670" y="149.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Nu</text>
+<text x="705" y="207.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="790" y="179.1" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">R</text>
+<text x="150" y="262" font-size="20" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1. Attack</text>
+<text x="440" y="262" font-size="20" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">2. Pick up H⁺</text>
+<text x="735" y="262" font-size="20" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">3. Done</text>
+</svg>

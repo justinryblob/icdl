@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="760" height="400" fill="#FFFFFF"/>
+<circle cx="350" cy="70" r="62" fill="#DCE5FE" stroke="none" stroke-width="4"/>
+<circle cx="350" cy="70" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="344.5" y1="70" x2="355.5" y2="70" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="350" y1="64.5" x2="350" y2="75.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="350" cy="200" r="62" fill="#DCE5FE" stroke="none" stroke-width="4"/>
+<circle cx="350" cy="200" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="344.5" y1="200" x2="355.5" y2="200" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="350" y1="194.5" x2="350" y2="205.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="350" cy="330" r="62" fill="#DCE5FE" stroke="none" stroke-width="4"/>
+<circle cx="350" cy="330" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="344.5" y1="330" x2="355.5" y2="330" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="350" y1="324.5" x2="350" y2="335.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="480" cy="70" r="62" fill="#DCE5FE" stroke="none" stroke-width="4"/>
+<circle cx="480" cy="70" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="474.5" y1="70" x2="485.5" y2="70" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="480" y1="64.5" x2="480" y2="75.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="480" cy="200" r="62" fill="#DCE5FE" stroke="none" stroke-width="4"/>
+<circle cx="480" cy="200" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="474.5" y1="200" x2="485.5" y2="200" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="480" y1="194.5" x2="480" y2="205.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="480" cy="330" r="62" fill="#DCE5FE" stroke="none" stroke-width="4"/>
+<circle cx="480" cy="330" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="474.5" y1="330" x2="485.5" y2="330" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="480" y1="324.5" x2="480" y2="335.5" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="40" y1="22" x2="730" y2="22" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="719.4,14.5 730,22 719.4,29.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="40" y1="135" x2="730" y2="135" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="719.4,127.5 730,135 719.4,142.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="40" y1="265" x2="730" y2="265" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="719.4,257.5 730,265 719.4,272.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="40" y1="378" x2="730" y2="378" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="719.4,370.5 730,378 719.4,385.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<path d="M40,182 H290 Q360,178 392,120 L428,14" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="417.5,21.6 428,14 431.6,26.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<path d="M40,344 H290 Q352,352 400,372 L440,388" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="432.9,377.1 440,388 427.3,390.9" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="40" y1="206" x2="325" y2="204" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="314.3,196.6 325,204 314.4,211.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<path d="M325,204 L120,232" fill="none" stroke="#3D6CF6" stroke-width="4" stroke-dasharray="2 9"/>
+<polyline points="131.6,237.9 120,232 129.5,223.1" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<rect x="8" y="50" width="176" height="60" rx="6" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="95" y="85.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">ALPHA PARTICLES</text>
+<text x="620" y="205.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">GOLD ATOMS</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="560" height="520" fill="#FFFFFF"/>
+<line x1="90" y1="490" x2="330" y2="490" stroke="#3D6CF6" stroke-width="9"/>
+<line x1="120" y1="490" x2="120" y2="30" stroke="#3D6CF6" stroke-width="7"/>
+<line x1="120" y1="120" x2="222" y2="120" stroke="#3D6CF6" stroke-width="6"/>
+<rect x="224" y="70" width="32" height="215" rx="0" fill="#DCE5FE" stroke="none" stroke-width="0"/>
+<path d="M222,20 V290 L235,310 V335 M258,20 V290 L245,310 V335" fill="none" stroke="#3D6CF6" stroke-width="4.5"/>
+<line x1="222" y1="50" x2="240" y2="50" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="69" x2="234" y2="69" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="88" x2="240" y2="88" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="107" x2="234" y2="107" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="126" x2="240" y2="126" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="145" x2="234" y2="145" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="164" x2="240" y2="164" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="183" x2="234" y2="183" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="202" x2="240" y2="202" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="221" x2="234" y2="221" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="240" x2="240" y2="240" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="259" x2="234" y2="259" stroke="#3D6CF6" stroke-width="2.5"/>
+<line x1="222" y1="312" x2="262" y2="312" stroke="#3D6CF6" stroke-width="7"/>
+<circle cx="240" cy="352" r="4" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<path d="M196,460 L209,430 H271 L284,460 Q292,480 278,482 H202 Q188,480 196,460Z" fill="#9EB5FA" stroke="none" stroke-width="0"/>
+<path d="M225,375 V400 L183,468 Q176,485 195,485 H285 Q304,485 297,468 L255,400 V375 M218,374 H262" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="285" y="147" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Burette: NaOH,</text>
+<text x="285" y="173" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">known concentration</text>
+<text x="290" y="319" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Tap</text>
+<text x="320" y="437" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Flask: acid, unknown,</text>
+<text x="320" y="463" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">with indicator</text>
+</svg>

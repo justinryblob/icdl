@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="880" height="440" fill="#FFFFFF"/>
+<line x1="300" y1="45" x2="300" y2="148" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="307.5,137.4 300,148 292.5,137.4" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<rect x="256.8" y="20" width="86.5" height="50" rx="10" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<text x="300" y="51.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">grams</text>
+<text x="316" y="136.7" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">÷ M</text>
+<line x1="90" y1="130" x2="233.8" y2="191.6" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="227,180.6 233.8,191.6 221.1,194.3" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<rect x="25.8" y="105" width="128.5" height="50" rx="10" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<text x="90" y="136.7" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">particles</text>
+<text x="180" y="202.7" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">÷ Nₐ</text>
+<line x1="122" y1="320" x2="237.2" y2="255.3" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="224.3,254 237.2,255.3 231.6,267" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<rect x="10.5" y="295" width="223" height="50" rx="10" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<text x="122" y="326.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">litres of solution</text>
+<text x="175" y="264.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">× c</text>
+<line x1="300" y1="395" x2="300" y2="292" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="292.5,302.6 300,292 307.5,302.6" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<rect x="214.8" y="370" width="170.5" height="50" rx="10" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<text x="300" y="401.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">litres of gas</text>
+<text x="316" y="316.6" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">PV/RT</text>
+<line x1="520" y1="345" x2="362.6" y2="255.6" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="368.2,267.3 362.6,255.6 375.5,254.3" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<rect x="445.2" y="320" width="149.5" height="50" rx="10" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<text x="520" y="351.6" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">charge (It)</text>
+<text x="420" y="268.6" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">÷ F</text>
+<circle cx="300" cy="220" r="64" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<text x="300" y="214.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">moles</text>
+<text x="300" y="241.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">of A</text>
+<circle cx="770" cy="220" r="64" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="5"/>
+<text x="770" y="214.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">moles</text>
+<text x="770" y="241.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">of B</text>
+<line x1="372" y1="220" x2="698" y2="220" stroke="#3D6CF6" stroke-width="12"/>
+<path d="M410,214 Q535,110 660,214" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<line x1="460" y1="214" x2="460" y2="183.7" stroke="#3D6CF6" stroke-width="3"/>
+<line x1="510" y1="214" x2="510" y2="167.1" stroke="#3D6CF6" stroke-width="3"/>
+<line x1="560" y1="214" x2="560" y2="167.1" stroke="#3D6CF6" stroke-width="3"/>
+<line x1="610" y1="214" x2="610" y2="183.7" stroke="#3D6CF6" stroke-width="3"/>
+<text x="535" y="147.7" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">mole ratio</text>
+</svg>

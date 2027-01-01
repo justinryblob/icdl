@@ -1,0 +1,8 @@
+{
+  // Tells Cloudflare which folder to publish. "previews" lets it build a preview of each pull request.
+  "name": "icdl",
+  "compatibility_date": "2026-12-17",
+  "observability": { "enabled": true },
+  "assets": { "directory": "icdl-site" },
+  "previews": {}
+}

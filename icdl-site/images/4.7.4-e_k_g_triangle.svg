@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" width="700" height="430" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="700" height="430" fill="#FFFFFF"/>
+<polygon points="350,70 110,350 590,350" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<circle cx="350" cy="70" r="50" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="5"/>
+<text x="350" y="79.8" font-size="28" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">ΔG°</text>
+<circle cx="110" cy="350" r="50" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="5"/>
+<text x="110" y="359.8" font-size="28" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">K</text>
+<circle cx="590" cy="350" r="50" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="5"/>
+<text x="590" y="359.8" font-size="28" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">E°</text>
+<text x="200" y="197.3" font-size="21" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">ΔG° = −RT ln K</text>
+<text x="500" y="197.3" font-size="21" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">ΔG° = −nFE°</text>
+<text x="350" y="395.4" font-size="21" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">E° = (RT/nF) ln K</text>
+</svg>

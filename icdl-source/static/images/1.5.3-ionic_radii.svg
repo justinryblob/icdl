@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="840" height="290" fill="#FFFFFF"/>
+<circle cx="115" cy="125" r="102.3" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="115" y="134.1" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Na</text>
+<text x="115" y="269" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">186 pm</text>
+<circle cx="305" cy="125" r="56.1" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="305" y="134.1" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Na⁺</text>
+<text x="305" y="269" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">102 pm</text>
+<circle cx="520" cy="125" r="54.5" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="520" y="134.1" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Cl</text>
+<text x="520" y="269" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">99 pm</text>
+<circle cx="725" cy="125" r="99.6" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="725" y="134.1" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Cl⁻</text>
+<text x="725" y="269" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">181 pm</text>
+<line x1="224" y1="125" x2="242" y2="125" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="233.8,119.3 242,125 233.8,130.7" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="583" y1="125" x2="613" y2="125" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="604.8,119.3 613,125 604.8,130.7" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+</svg>

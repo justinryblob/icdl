@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="840" height="290" fill="#FFFFFF"/>
+<circle cx="30" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="60" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="90" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="120" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="150" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="180" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="45" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="75" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="105" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="135" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="165" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="45" cy="70" r="12" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="45" y="74.9" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<circle cx="65" cy="70" r="12" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="65" y="74.9" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<line x1="120" y1="70" x2="160" y2="70" stroke="#3D6CF6" stroke-width="11"/>
+<line x1="120" y1="70" x2="160" y2="70" stroke="#FFFFFF" stroke-width="4"/>
+<circle cx="120" cy="70" r="18" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="120" y="76" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">C</text>
+<circle cx="163" cy="70" r="18" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="163" y="76" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">C</text>
+<line x1="55" y1="95" x2="55" y2="145" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="62.5,134.4 55,145 47.5,134.4" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="141" y1="100" x2="141" y2="150" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="148.5,139.4 141,150 133.5,139.4" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="105" y="273.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">1. ADSORB</text>
+<circle cx="240" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="270" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="300" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="330" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="360" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="390" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="255" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="285" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="315" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="345" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="375" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="240" cy="179" r="12" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="240" y="183.9" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<circle cx="273" cy="179" r="12" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="273" y="183.9" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<line x1="330" y1="170" x2="373" y2="170" stroke="#3D6CF6" stroke-width="6"/>
+<circle cx="330" cy="172" r="18" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="330" y="177.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">C</text>
+<circle cx="373" cy="172" r="18" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="373" y="177.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">C</text>
+<text x="315" y="273.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">2. WEAKEN</text>
+<circle cx="450" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="480" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="510" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="540" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="570" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="600" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="465" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="495" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="525" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="555" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="585" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="480" cy="179" r="12" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="480" y="183.9" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<line x1="517" y1="150" x2="497" y2="172" stroke="#6D90F8" stroke-width="3" stroke-dasharray="3 7"/>
+<line x1="530" y1="165" x2="573" y2="165" stroke="#3D6CF6" stroke-width="6"/>
+<line x1="577" y1="160" x2="599" y2="138" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="530" cy="168" r="18" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="530" y="173.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">C</text>
+<circle cx="573" cy="166" r="18" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="573" y="171.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">C</text>
+<circle cx="601" cy="136" r="12" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="601" y="140.9" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<line x1="485" y1="160" x2="507" y2="148" stroke="#6D90F8" stroke-width="3"/>
+<polyline points="498.1,147 507,148 503,156.1" fill="none" stroke="#6D90F8" stroke-width="3"/>
+<text x="525" y="273.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">3. COMBINE</text>
+<circle cx="660" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="690" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="720" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="750" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="780" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="810" cy="205" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="675" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="705" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="735" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="765" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="795" cy="226" r="14" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3"/>
+<line x1="713" y1="80" x2="757" y2="80" stroke="#3D6CF6" stroke-width="6"/>
+<line x1="713" y1="80" x2="691" y2="58" stroke="#3D6CF6" stroke-width="5"/>
+<line x1="757" y1="80" x2="779" y2="58" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="713" cy="80" r="18" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="713" y="86" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">C</text>
+<circle cx="757" cy="80" r="18" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="757" y="86" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">C</text>
+<circle cx="689" cy="56" r="12" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="689" y="60.9" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<circle cx="781" cy="56" r="12" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="781" y="60.9" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H</text>
+<line x1="735" y1="165" x2="735" y2="112" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="727.5,122.6 735,112 742.5,122.6" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="735" y="273.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">4. LEAVE</text>
+</svg>

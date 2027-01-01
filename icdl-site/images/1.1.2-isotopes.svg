@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="760" height="290" fill="#FFFFFF"/>
+<circle cx="130" cy="115" r="92" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="189.1" cy="44.5" r="16" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="181.1" y1="44.5" x2="197.1" y2="44.5" stroke="#3D6CF6" stroke-width="2.56"/>
+<circle cx="130" cy="115" r="24" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="118" y1="115" x2="142" y2="115" stroke="#FFFFFF" stroke-width="3.84"/>
+<line x1="130" y1="103" x2="130" y2="127" stroke="#FFFFFF" stroke-width="3.84"/>
+<text x="130" y="244.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">HYDROGEN-1</text>
+<text x="130" y="270.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1 proton</text>
+<circle cx="380" cy="115" r="92" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="439.1" cy="44.5" r="16" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="431.1" y1="44.5" x2="447.1" y2="44.5" stroke="#3D6CF6" stroke-width="2.56"/>
+<circle cx="400" cy="115" r="24" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="360" cy="115" r="24" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="348" y1="115" x2="372" y2="115" stroke="#FFFFFF" stroke-width="3.84"/>
+<line x1="360" y1="103" x2="360" y2="127" stroke="#FFFFFF" stroke-width="3.84"/>
+<text x="380" y="244.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">HYDROGEN-2</text>
+<text x="380" y="270.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1 proton, 1 neutron</text>
+<circle cx="630" cy="115" r="92" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="689.1" cy="44.5" r="16" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="681.1" y1="44.5" x2="697.1" y2="44.5" stroke="#3D6CF6" stroke-width="2.56"/>
+<circle cx="608" cy="131" r="24" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="652" cy="131" r="24" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="630" cy="95" r="24" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="618" y1="95" x2="642" y2="95" stroke="#FFFFFF" stroke-width="3.84"/>
+<line x1="630" y1="83" x2="630" y2="107" stroke="#FFFFFF" stroke-width="3.84"/>
+<text x="630" y="244.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">HYDROGEN-3</text>
+<text x="630" y="270.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1 proton, 2 neutrons</text>
+</svg>

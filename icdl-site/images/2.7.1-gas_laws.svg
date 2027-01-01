@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="840" height="320" fill="#FFFFFF"/>
+<polyline points="50,25 50,205 250,205" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="150" y="237.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">VOLUME</text>
+<text x="26" y="121.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 26 115)">PRESSURE</text>
+<polyline points="72,41.4 73.9,54.4 75.8,65.6 77.7,75.2 79.6,83.6 81.6,90.9 83.5,97.4 85.4,103.2 87.3,108.5 89.2,113.2 91.1,117.4 93,121.3 94.9,124.9 96.8,128.1 98.8,131.2 100.7,133.9 102.6,136.5 104.5,138.9 106.4,141.2 108.3,143.3 110.2,145.2 112.1,147.1 114,148.8 116,150.4 117.9,152 119.8,153.4 121.7,154.8 123.6,156.1 125.5,157.3 127.4,158.5 129.3,159.6 131.2,160.7 133.2,161.7 135.1,162.7 137,163.6 138.9,164.5 140.8,165.4 142.7,166.2 144.6,167 146.5,167.7 148.4,168.4 150.4,169.1 152.3,169.8 154.2,170.4 156.1,171.1 158,171.7 159.9,172.2 161.8,172.8 163.7,173.3 165.6,173.9 167.6,174.4 169.5,174.9 171.4,175.3 173.3,175.8 175.2,176.2 177.1,176.7 179,177.1 180.9,177.5 182.8,177.9 184.8,178.3 186.7,178.7 188.6,179 190.5,179.4 192.4,179.7 194.3,180.1 196.2,180.4 198.1,180.7 200,181 202,181.3 203.9,181.6 205.8,181.9 207.7,182.2 209.6,182.4 211.5,182.7 213.4,183 215.3,183.2 217.2,183.5 219.2,183.7 221.1,184 223,184.2 224.9,184.4 226.8,184.6 228.7,184.9 230.6,185.1 232.5,185.3 234.4,185.5 236.4,185.7 238.3,185.9 240.2,186.1 242.1,186.3 244,186.4" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="330,25 330,205 530,205" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="430" y="237.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">TEMPERATURE</text>
+<text x="306" y="121.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 306 115)">VOLUME</text>
+<line x1="330" y1="205" x2="400" y2="151" stroke="#9EB5FA" stroke-width="5" stroke-dasharray="4 10"/>
+<line x1="400" y1="151" x2="520" y2="58.3" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="610,25 610,205 810,205" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="710" y="237.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">TEMPERATURE</text>
+<text x="586" y="121.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 586 115)">PRESSURE</text>
+<line x1="610" y1="205" x2="680" y2="151" stroke="#9EB5FA" stroke-width="5" stroke-dasharray="4 10"/>
+<line x1="680" y1="151" x2="800" y2="58.3" stroke="#3D6CF6" stroke-width="5"/>
+<text x="150" y="274.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">BOYLE</text>
+<text x="150" y="303.3" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">PV = constant</text>
+<text x="430" y="274.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">CHARLES</text>
+<text x="430" y="303.3" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">V/T = constant</text>
+<text x="710" y="274.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">GAY-LUSSAC</text>
+<text x="710" y="303.3" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">P/T = constant</text>
+<text x="330" y="226.9" font-size="14" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">0 K</text>
+<text x="610" y="226.9" font-size="14" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">0 K</text>
+</svg>

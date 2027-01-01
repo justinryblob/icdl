@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" width="840" height="440" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="840" height="440" fill="#FFFFFF"/>
+<polyline points="90,25 90,370 810,370" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="450" y="402.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">ATOMIC NUMBER</text>
+<text x="22" y="200.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 22 195)">IONIZATION ENERGY (kJ/mol)</text>
+<line x1="90" y1="301" x2="810" y2="301" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="305.9" font-size="14" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">500</text>
+<line x1="90" y1="232" x2="810" y2="232" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="236.9" font-size="14" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">1000</text>
+<line x1="90" y1="163" x2="810" y2="163" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="167.9" font-size="14" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">1500</text>
+<line x1="90" y1="94" x2="810" y2="94" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="98.9" font-size="14" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">2000</text>
+<polyline points="124.3,188.9 158.6,42.7 192.9,298.2 227.1,245.9 261.4,259.5 295.7,220.1 330,176.5 364.3,188.7 398.6,138 432.9,82.8 467.1,301.6 501.4,268.2 535.7,290.2 570,261.5 604.3,230.3 638.6,232 672.9,197.4 707.1,160.1 741.4,312.2 775.7,288.6" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<circle cx="124.3" cy="188.9" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="124.3" y="218.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">H</text>
+<circle cx="158.6" cy="42.7" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="158.6" y="28.6" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">He</text>
+<circle cx="192.9" cy="298.2" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="192.9" y="328.2" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Li</text>
+<circle cx="227.1" cy="245.9" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="227.1" y="231.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Be</text>
+<circle cx="261.4" cy="259.5" r="7" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="261.4" y="289.4" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">B</text>
+<circle cx="295.7" cy="220.1" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="295.7" y="206.1" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">C</text>
+<circle cx="330" cy="176.5" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="330" y="162.5" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">N</text>
+<circle cx="364.3" cy="188.7" r="7" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="364.3" y="218.6" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">O</text>
+<circle cx="398.6" cy="138" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="398.6" y="124" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">F</text>
+<circle cx="432.9" cy="82.8" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="432.9" y="68.8" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Ne</text>
+<circle cx="467.1" cy="301.6" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="467.1" y="331.5" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Na</text>
+<circle cx="501.4" cy="268.2" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="501.4" y="254.1" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Mg</text>
+<circle cx="535.7" cy="290.2" r="7" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="535.7" y="320.2" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Al</text>
+<circle cx="570" cy="261.5" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="570" y="247.5" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Si</text>
+<circle cx="604.3" cy="230.3" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="604.3" y="216.3" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">P</text>
+<circle cx="638.6" cy="232" r="7" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="638.6" y="261.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">S</text>
+<circle cx="672.9" cy="197.4" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="672.9" y="183.3" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Cl</text>
+<circle cx="707.1" cy="160.1" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="707.1" y="146.1" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Ar</text>
+<circle cx="741.4" cy="312.2" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="741.4" y="342.1" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">K</text>
+<circle cx="775.7" cy="288.6" r="7" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="775.7" y="274.5" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Ca</text>
+</svg>

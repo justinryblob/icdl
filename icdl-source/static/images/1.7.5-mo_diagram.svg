@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="400" fill="#FFFFFF"/>
+<line x1="75" y1="170" x2="149" y2="80" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 7"/>
+<line x1="275" y1="170" x2="201" y2="80" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 7"/>
+<line x1="75" y1="170" x2="149" y2="260" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 7"/>
+<line x1="275" y1="170" x2="201" y2="260" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 7"/>
+<rect x="26" y="146" width="48" height="48" rx="2" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="50" y1="185" x2="50" y2="155" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="44.8,162.4 50,155 55.2,162.4" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="50" y="217.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1s</text>
+<rect x="276" y="146" width="48" height="48" rx="2" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="300" y1="185" x2="300" y2="155" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="294.8,162.4 300,155 305.2,162.4" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="300" y="217.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1s</text>
+<rect x="151" y="236" width="48" height="48" rx="2" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="167" y1="275" x2="167" y2="245" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="161.8,252.4 167,245 172.2,252.4" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<line x1="183" y1="245" x2="183" y2="275" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="188.2,267.6 183,275 177.8,267.6" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="175" y="307.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">σ</text>
+<rect x="151" y="56" width="48" height="48" rx="2" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<text x="175" y="128" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">σ*</text>
+<text x="175" y="354.8" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">H₂</text>
+<text x="175" y="385.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">BOND ORDER 1</text>
+<line x1="525" y1="170" x2="599" y2="80" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 7"/>
+<line x1="725" y1="170" x2="651" y2="80" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 7"/>
+<line x1="525" y1="170" x2="599" y2="260" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 7"/>
+<line x1="725" y1="170" x2="651" y2="260" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 7"/>
+<rect x="476" y="146" width="48" height="48" rx="2" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="492" y1="185" x2="492" y2="155" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="486.8,162.4 492,155 497.2,162.4" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<line x1="508" y1="155" x2="508" y2="185" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="513.2,177.6 508,185 502.8,177.6" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="500" y="217.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1s</text>
+<rect x="726" y="146" width="48" height="48" rx="2" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="742" y1="185" x2="742" y2="155" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="736.8,162.4 742,155 747.2,162.4" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<line x1="758" y1="155" x2="758" y2="185" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="763.2,177.6 758,185 752.8,177.6" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="750" y="217.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">1s</text>
+<rect x="601" y="236" width="48" height="48" rx="2" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="617" y1="275" x2="617" y2="245" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="611.8,252.4 617,245 622.2,252.4" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<line x1="633" y1="245" x2="633" y2="275" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="638.2,267.6 633,275 627.8,267.6" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="625" y="307.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">σ</text>
+<rect x="601" y="56" width="48" height="48" rx="2" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="617" y1="95" x2="617" y2="65" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="611.8,72.4 617,65 622.2,72.4" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<line x1="633" y1="65" x2="633" y2="95" stroke="#3D6CF6" stroke-width="3.5"/>
+<polyline points="638.2,87.6 633,95 627.8,87.6" fill="none" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="625" y="128" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">σ*</text>
+<text x="625" y="354.8" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">He₂</text>
+<text x="625" y="385.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">BOND ORDER 0</text>
+<line x1="400" y1="310" x2="400" y2="40" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="392.5,50.6 400,40 407.5,50.6" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<text x="424" y="180.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 424 175)">ENERGY</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="430" fill="#FFFFFF"/>
+<rect x="70" y="120" width="660" height="240" rx="12" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="5"/>
+<rect x="85" y="135" width="190" height="210" rx="6" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<rect x="525" y="135" width="190" height="210" rx="6" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="400" y1="125" x2="400" y2="355" stroke="#9EB5FA" stroke-width="5" stroke-dasharray="10 9"/>
+<line x1="98" y1="155" x2="262" y2="155" stroke="#3D6CF6" stroke-width="6"/>
+<line x1="538" y1="155" x2="702" y2="155" stroke="#9EB5FA" stroke-width="11"/>
+<line x1="98" y1="197" x2="262" y2="197" stroke="#3D6CF6" stroke-width="6"/>
+<line x1="538" y1="197" x2="702" y2="197" stroke="#9EB5FA" stroke-width="11"/>
+<line x1="98" y1="239" x2="262" y2="239" stroke="#3D6CF6" stroke-width="6"/>
+<line x1="538" y1="239" x2="702" y2="239" stroke="#9EB5FA" stroke-width="11"/>
+<line x1="98" y1="281" x2="262" y2="281" stroke="#3D6CF6" stroke-width="6"/>
+<line x1="538" y1="281" x2="702" y2="281" stroke="#9EB5FA" stroke-width="11"/>
+<line x1="98" y1="323" x2="262" y2="323" stroke="#3D6CF6" stroke-width="6"/>
+<line x1="538" y1="323" x2="702" y2="323" stroke="#9EB5FA" stroke-width="11"/>
+<circle cx="130" cy="176" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="130" y="180.6" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Li</text>
+<circle cx="215" cy="176" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="215" y="180.6" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Li</text>
+<circle cx="170" cy="218" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="170" y="222.6" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Li</text>
+<circle cx="235" cy="260" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="235" y="264.6" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Li</text>
+<circle cx="140" cy="302" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="140" y="306.6" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Li</text>
+<circle cx="585" cy="218" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="585" y="222.6" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Li</text>
+<circle cx="660" cy="302" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="660" y="306.6" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Li</text>
+<circle cx="325" cy="205" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="325" y="209.6" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Li</text>
+<line x1="348" y1="205" x2="385" y2="205" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="374.4,197.5 385,205 374.4,212.5" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<line x1="425" y1="205" x2="500" y2="205" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="489.4,197.5 500,205 489.4,212.5" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<circle cx="325" cy="275" r="15" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="325" y="279.6" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Li</text>
+<line x1="348" y1="275" x2="385" y2="275" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="374.4,267.5 385,275 374.4,282.5" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<line x1="425" y1="275" x2="500" y2="275" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="489.4,267.5 500,275 489.4,282.5" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="180,132 180,55 345,55" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<polyline points="455,55 620,55 620,132" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<rect x="345" y="28" width="110" height="54" rx="12" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="5"/>
+<text x="400" y="62" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">phone</text>
+<line x1="215" y1="32" x2="300" y2="32" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="289.4,24.5 300,32 289.4,39.5" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<text x="200" y="39.4" font-size="21" font-weight="600" text-anchor="end" letter-spacing="0" fill="#6D90F8">e⁻</text>
+<line x1="490" y1="32" x2="575" y2="32" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="564.4,24.5 575,32 564.4,39.5" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<text x="590" y="39.4" font-size="21" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8">e⁻</text>
+<text x="180" y="393.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1" fill="#3D6CF6">GRAPHITE (ANODE)</text>
+<text x="620" y="393.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1" fill="#3D6CF6">METAL OXIDE (CATHODE)</text>
+<text x="400" y="392.9" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="1" fill="#6D90F8">SEPARATOR</text>
+<text x="400" y="420.6" font-size="16" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#6D90F8">Li⁺ through the electrolyte</text>
+</svg>

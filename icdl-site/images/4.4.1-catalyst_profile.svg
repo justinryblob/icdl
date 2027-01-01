@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="720" height="430" fill="#FFFFFF"/>
+<polyline points="75,15 75,355 685,355" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="380" y="386.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">REACTION PROGRESS</text>
+<text x="53" y="190.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 53 185)">ENERGY</text>
+<path d="M111.6,212.20000000000002 H197.0 C294.6,212.20000000000002 306.8,35.400000000000034 380.0,35.400000000000034 S465.40000000000003,304.0 563.0,304.0 H648.4" fill="none" stroke="#3D6CF6" stroke-width="5.5"/>
+<path d="M111.6,212.20000000000002 H197.0 C294.6,212.20000000000002 306.8,130.6 380.0,130.6 S465.40000000000003,304.0 563.0,304.0 H648.4" fill="none" stroke="#6D90F8" stroke-width="5.5" stroke-dasharray="14 10"/>
+<line x1="230" y1="212.2" x2="660" y2="212.2" stroke="#9EB5FA" stroke-width="2.5" stroke-dasharray="4 8"/>
+<line x1="640" y1="212.2" x2="640" y2="297" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="647.5,286.4 640,297 632.5,286.4" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<text x="628" y="263.8" font-size="21" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">ΔH</text>
+<text x="440" y="56" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">without catalyst</text>
+<text x="372" y="191.7" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8">with catalyst</text>
+<text x="165" y="196.5" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">reactants</text>
+<text x="600" y="334.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">products</text>
+</svg>

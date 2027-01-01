@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 480" width="780" height="480" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="780" height="480" fill="#FFFFFF"/>
+<polyline points="90,25 90,415 690,415" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="390" y="447.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">PERIOD</text>
+<text x="22" y="220.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 22 215)">BOILING POINT (°C)</text>
+<line x1="90" y1="354.1" x2="690" y2="354.1" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="359.3" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">−150</text>
+<line x1="90" y1="293.1" x2="690" y2="293.1" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="298.4" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">−100</text>
+<line x1="90" y1="232.2" x2="690" y2="232.2" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="237.4" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">−50</text>
+<line x1="90" y1="171.2" x2="690" y2="171.2" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="176.5" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">0</text>
+<line x1="90" y1="110.3" x2="690" y2="110.3" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="115.6" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">50</text>
+<line x1="90" y1="49.4" x2="690" y2="49.4" stroke="#9EB5FA" stroke-width="1.5" stroke-dasharray="3 7"/>
+<text x="80" y="54.6" font-size="15" font-weight="500" text-anchor="end" letter-spacing="0" fill="#3D6CF6">100</text>
+<text x="156.7" y="433.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">2</text>
+<text x="323.3" y="433.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">3</text>
+<text x="490" y="433.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">4</text>
+<text x="656.7" y="433.6" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">5</text>
+<polyline points="156.7,49.4 323.3,244.4 490,221.2 656.7,173.7" fill="none" stroke="#3D6CF6" stroke-width="4.5"/>
+<circle cx="156.7" cy="49.4" r="6" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="323.3" cy="244.4" r="6" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="490" cy="221.2" r="6" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="656.7" cy="173.7" r="6" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3"/>
+<text x="170.7" y="44.4" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">H₂O</text>
+<text x="672.7" y="179.6" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">H₂Te</text>
+<polyline points="156.7,146.9 323.3,274.8 490,252.9 656.7,213.9" fill="none" stroke="#6D90F8" stroke-width="4.5" stroke-dasharray="10 6"/>
+<circle cx="156.7" cy="146.9" r="6" fill="#FFFFFF" stroke="#6D90F8" stroke-width="3"/>
+<circle cx="323.3" cy="274.8" r="6" fill="#FFFFFF" stroke="#6D90F8" stroke-width="3"/>
+<circle cx="490" cy="252.9" r="6" fill="#FFFFFF" stroke="#6D90F8" stroke-width="3"/>
+<circle cx="656.7" cy="213.9" r="6" fill="#FFFFFF" stroke="#6D90F8" stroke-width="3"/>
+<text x="170.7" y="141.9" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">HF</text>
+<text x="672.7" y="219.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">HI</text>
+<polyline points="156.7,211.5 323.3,278.5 490,246.8 656.7,192" fill="none" stroke="#3D6CF6" stroke-width="4.5" stroke-dasharray="3 8"/>
+<circle cx="156.7" cy="211.5" r="6" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="323.3" cy="278.5" r="6" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="490" cy="246.8" r="6" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3"/>
+<circle cx="656.7" cy="192" r="6" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3"/>
+<text x="170.7" y="206.5" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">NH₃</text>
+<text x="672.7" y="197.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">SbH₃</text>
+<polyline points="156.7,367.5 323.3,307.8 490,278.5 656.7,234.6" fill="none" stroke="#9EB5FA" stroke-width="4.5"/>
+<circle cx="156.7" cy="367.5" r="6" fill="#9EB5FA" stroke="#9EB5FA" stroke-width="3"/>
+<circle cx="323.3" cy="307.8" r="6" fill="#9EB5FA" stroke="#9EB5FA" stroke-width="3"/>
+<circle cx="490" cy="278.5" r="6" fill="#9EB5FA" stroke="#9EB5FA" stroke-width="3"/>
+<circle cx="656.7" cy="234.6" r="6" fill="#9EB5FA" stroke="#9EB5FA" stroke-width="3"/>
+<text x="170.7" y="386.5" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">CH₄</text>
+<text x="672.7" y="240.6" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">SnH₄</text>
+</svg>

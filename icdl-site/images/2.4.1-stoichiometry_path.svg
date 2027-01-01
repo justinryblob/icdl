@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 200" width="860" height="200" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="860" height="200" fill="#FFFFFF"/>
+<rect x="5" y="60" width="150" height="76" rx="10" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<text x="80" y="105" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">grams of A</text>
+<rect x="235" y="60" width="150" height="76" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="310" y="105" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">moles of A</text>
+<rect x="475" y="60" width="150" height="76" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="550" y="105" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">moles of B</text>
+<rect x="705" y="60" width="150" height="76" rx="10" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<text x="780" y="105" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">grams of B</text>
+<line x1="160" y1="98" x2="230" y2="98" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="219.4,90.5 230,98 219.4,105.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="195" y="78.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">÷ M</text>
+<text x="195" y="129.6" font-size="16" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">of A</text>
+<line x1="390" y1="98" x2="470" y2="98" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="459.4,90.5 470,98 459.4,105.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="430" y="78.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">ratio</text>
+<text x="430" y="129.6" font-size="16" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">B / A</text>
+<line x1="630" y1="98" x2="700" y2="98" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="689.4,90.5 700,98 689.4,105.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="665" y="78.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">× M</text>
+<text x="665" y="129.6" font-size="16" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">of B</text>
+<circle cx="195" cy="170" r="16" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="195" y="175.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">1</text>
+<circle cx="430" cy="170" r="16" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="430" y="175.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">2</text>
+<circle cx="665" cy="170" r="16" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="665" y="175.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">3</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 650" width="880" height="650" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="880" height="650" fill="#FFFFFF"/>
+<line x1="345" y1="50" x2="225" y2="50" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="235.6,57.5 225,50 235.6,42.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="285" y="34" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">H₂, Ni</text>
+<line x1="125" y1="78" x2="125" y2="184" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="132.5,173.4 125,184 117.5,173.4" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="137" y="135.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">Br₂, UV</text>
+<line x1="350" y1="76" x2="205" y2="184" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="218,183.6 205,184 209.1,171.7" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="318" y="106" font-size="17" font-weight="600" text-anchor="end" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">HBr</text>
+<line x1="238" y1="184" x2="384" y2="78" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="371,78.2 384,78 379.8,90.3" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="330" y="163.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">KOH, ethanol</text>
+<line x1="450" y1="78" x2="450" y2="184" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="457.5,173.4 450,184 442.5,173.4" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="462" y="135.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">H₂O, H⁺</text>
+<line x1="428" y1="184" x2="428" y2="78" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="420.5,88.6 428,78 435.5,88.6" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="230" y1="215" x2="340" y2="215" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="329.4,207.5 340,215 329.4,222.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="285" y="243.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">NaOH(aq)</text>
+<line x1="545" y1="192" x2="668" y2="76" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="655.1,77.9 668,76 665.4,88.7" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="600" y="133.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">[O], secondary</text>
+<line x1="550" y1="215" x2="660" y2="215" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="649.4,207.5 660,215 649.4,222.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="605" y="243.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">[O], primary</text>
+<line x1="125" y1="243" x2="125" y2="349" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="132.5,338.4 125,349 117.5,338.4" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="137" y="301.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">KCN</text>
+<path d="M30,243 C8,330 8,440 40,514" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="42.3,501.2 40,514 28.7,507.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="40" y="453.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">NH₃</text>
+<line x1="125" y1="408" x2="125" y2="514" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="132.5,503.4 125,514 117.5,503.4" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="137" y="455.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">H₂, Ni</text>
+<line x1="445" y1="243" x2="445" y2="349" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="452.5,338.4 445,349 437.5,338.4" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="457" y="301.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">+ acid, H⁺</text>
+<line x1="660" y1="380" x2="550" y2="380" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="560.6,387.5 550,380 560.6,372.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="605" y="408.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">+ alcohol, H⁺</text>
+<line x1="765" y1="243" x2="765" y2="349" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="772.5,338.4 765,349 757.5,338.4" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="777" y="301.9" font-size="17" font-weight="600" text-anchor="start" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">[O]</text>
+<polyline points="200,408 200,468 720,468 720,412" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="712.5,422.6 720,412 727.5,422.6" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="460" y="451.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">H₃O⁺, heat</text>
+<line x1="230" y1="545" x2="340" y2="545" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="329.4,537.5 340,545 329.4,552.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="285" y="574" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">+ acid</text>
+<polyline points="800,408 800,545 554,545" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<polyline points="564.6,552.5 554,545 564.6,537.5" fill="none" stroke="#3D6CF6" stroke-width="4"/>
+<text x="680" y="574" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#6D90F8" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">+ amine (as acyl chloride)</text>
+<rect x="27" y="24" width="196" height="52" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="125" y="57" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Alkane</text>
+<rect x="347" y="24" width="196" height="52" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="445" y="57" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Alkene</text>
+<rect x="667" y="24" width="196" height="52" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="765" y="57" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Ketone</text>
+<rect x="27" y="189" width="196" height="52" rx="10" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<text x="125" y="222" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Halogenoalkane</text>
+<rect x="347" y="189" width="196" height="52" rx="10" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<text x="445" y="222" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">Alcohol</text>
+<rect x="667" y="189" width="196" height="52" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="765" y="222" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Aldehyde</text>
+<rect x="27" y="354" width="196" height="52" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="125" y="387" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Nitrile</text>
+<rect x="347" y="354" width="196" height="52" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="445" y="387" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Ester</text>
+<rect x="667" y="354" width="196" height="52" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="765" y="387" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Carboxylic acid</text>
+<rect x="27" y="519" width="196" height="52" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="125" y="552" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Amine</text>
+<rect x="347" y="519" width="196" height="52" rx="10" fill="#DCE5FE" stroke="#3D6CF6" stroke-width="4"/>
+<text x="445" y="552" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Amide</text>
+<text x="440" y="631" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Alcohol back to alkene: concentrated H₂SO₄ and heat.  [O] = oxidizing agent</text>
+</svg>

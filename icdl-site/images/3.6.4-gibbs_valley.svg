@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="760" height="420" fill="#FFFFFF"/>
+<polyline points="85,20 85,340 725,340" fill="none" stroke="#3D6CF6" stroke-width="6"/>
+<text x="61" y="186.3" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6" transform="rotate(-90 61 180)">G OF THE MIXTURE</text>
+<polyline points="85,93.1 89,98.5 93,102.8 97,106.8 101,110.5 105,114.1 109,117.4 113,120.7 117,123.9 121,126.9 125,129.9 129,132.8 133,135.7 137,138.5 141,141.2 145,143.8 149,146.5 153,149 157,151.5 161,154 165,156.4 169,158.8 173,161.2 177,163.5 181,165.8 185,168 189,170.2 193,172.4 197,174.5 201,176.6 205,178.7 209,180.8 213,182.8 217,184.8 221,186.8 225,188.7 229,190.6 233,192.5 237,194.4 241,196.2 245,198 249,199.8 253,201.6 257,203.4 261,205.1 265,206.8 269,208.5 273,210.1 277,211.8 281,213.4 285,215 289,216.6 293,218.1 297,219.7 301,221.2 305,222.7 309,224.1 313,225.6 317,227 321,228.5 325,229.9 329,231.2 333,232.6 337,233.9 341,235.3 345,236.6 349,237.9 353,239.1 357,240.4 361,241.6 365,242.8 369,244 373,245.2 377,246.4 381,247.5 385,248.6 389,249.8 393,250.8 397,251.9 401,253 405,254 409,255 413,256 417,257 421,258 425,258.9 429,259.9 433,260.8 437,261.7 441,262.5 445,263.4 449,264.3 453,265.1 457,265.9 461,266.7 465,267.4 469,268.2 473,268.9 477,269.6 481,270.3 485,271 489,271.7 493,272.3 497,272.9 501,273.5 505,274.1 509,274.7 513,275.2 517,275.7 521,276.2 525,276.7 529,277.2 533,277.6 537,278 541,278.4 545,278.8 549,279.1 553,279.5 557,279.8 561,280.1 565,280.3 569,280.6 573,280.8 577,281 581,281.1 585,281.3 589,281.4 593,281.5 597,281.5 601,281.6 605,281.6 609,281.5 613,281.5 617,281.4 621,281.3 625,281.1 629,281 633,280.7 637,280.5 641,280.2 645,279.9 649,279.5 653,279.1 657,278.6 661,278.1 665,277.6 669,277 673,276.3 677,275.6 681,274.8 685,273.9 689,273 693,272 697,270.9 701,269.7 705,268.3 709,266.9 713,265.2 717,263.3 721,261 725,257.7" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="603.6" cy="281.6" r="10" fill="#3D6CF6" stroke="none" stroke-width="4"/>
+<line x1="603.6" y1="281.6" x2="603.6" y2="340" stroke="#6D90F8" stroke-width="3" stroke-dasharray="4 8"/>
+<text x="615.6" y="252.2" font-size="19" font-weight="600" text-anchor="end" letter-spacing="0" fill="#3D6CF6">equilibrium: ΔG = 0</text>
+<line x1="213" y1="152.8" x2="315.4" y2="196.5" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="308.5,185.4 315.4,196.5 302.7,199.1" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<text x="277" y="162.1" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0" fill="#3D6CF6">Q &lt; K, goes forward</text>
+<line x1="721.8" y1="230.5" x2="686.6" y2="243.6" stroke="#6D90F8" stroke-width="4"/>
+<polyline points="695.3,245.8 686.6,243.6 691.7,236.2" fill="none" stroke="#6D90F8" stroke-width="4"/>
+<text x="718" y="210" font-size="18" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">Q > K</text>
+<text x="85" y="371.2" font-size="15" font-weight="600" text-anchor="start" letter-spacing="1.6" fill="#3D6CF6">PURE REACTANTS</text>
+<text x="725" y="371.2" font-size="15" font-weight="600" text-anchor="end" letter-spacing="1.6" fill="#3D6CF6">PURE PRODUCTS</text>
+</svg>

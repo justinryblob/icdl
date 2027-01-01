@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="'Josefin Sans','Century Gothic','Avenir Next','Segoe UI',system-ui,Roboto,'Helvetica Neue',Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="840" height="320" fill="#FFFFFF"/>
+<rect x="32" y="60" width="206" height="178" rx="8" fill="#DCE5FE" stroke="none" stroke-width="0"/>
+<path d="M22,20 L30,26 V230 Q30,240 40,240 H230 Q240,240 240,230 V26 L248,20" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="62" cy="90" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="55" y1="90" x2="69" y2="90" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="62" y1="83" x2="62" y2="97" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="111" cy="90" r="14" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="104" y1="90" x2="118" y2="90" stroke="#3D6CF6" stroke-width="2.5"/>
+<circle cx="160" cy="90" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="153" y1="90" x2="167" y2="90" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="160" y1="83" x2="160" y2="97" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="209" cy="90" r="14" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="202" y1="90" x2="216" y2="90" stroke="#3D6CF6" stroke-width="2.5"/>
+<circle cx="86" cy="132" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="79" y1="132" x2="93" y2="132" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="86" y1="125" x2="86" y2="139" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="135" cy="132" r="14" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="128" y1="132" x2="142" y2="132" stroke="#3D6CF6" stroke-width="2.5"/>
+<circle cx="184" cy="132" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="177" y1="132" x2="191" y2="132" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="184" y1="125" x2="184" y2="139" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="62" cy="174" r="14" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="55" y1="174" x2="69" y2="174" stroke="#3D6CF6" stroke-width="2.5"/>
+<circle cx="111" cy="174" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="104" y1="174" x2="118" y2="174" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="111" y1="167" x2="111" y2="181" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="160" cy="174" r="14" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="153" y1="174" x2="167" y2="174" stroke="#3D6CF6" stroke-width="2.5"/>
+<circle cx="209" cy="174" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="202" y1="174" x2="216" y2="174" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="209" y1="167" x2="209" y2="181" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="86" cy="216" r="14" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="79" y1="216" x2="93" y2="216" stroke="#3D6CF6" stroke-width="2.5"/>
+<circle cx="135" cy="216" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="128" y1="216" x2="142" y2="216" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="135" y1="209" x2="135" y2="223" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="184" cy="216" r="14" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="177" y1="216" x2="191" y2="216" stroke="#3D6CF6" stroke-width="2.5"/>
+<text x="135" y="275.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">STRONG</text>
+<text x="135" y="302.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">all ions</text>
+<rect x="312" y="60" width="206" height="178" rx="8" fill="#DCE5FE" stroke="none" stroke-width="0"/>
+<path d="M302,20 L310,26 V230 Q310,240 320,240 H510 Q520,240 520,230 V26 L528,20" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="333" cy="90" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="351" cy="90" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="391" cy="90" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="384" y1="90" x2="398" y2="90" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="391" y1="83" x2="391" y2="97" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="431" cy="90" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="449" cy="90" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="480" cy="90" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="498" cy="90" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="357" cy="132" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="375" cy="132" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="415" cy="132" r="14" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="408" y1="132" x2="422" y2="132" stroke="#3D6CF6" stroke-width="2.5"/>
+<circle cx="455" cy="132" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="473" cy="132" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="333" cy="174" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="351" cy="174" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="391" cy="174" r="14" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="384" y1="174" x2="398" y2="174" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="391" y1="167" x2="391" y2="181" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="431" cy="174" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="449" cy="174" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="480" cy="174" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="498" cy="174" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="357" cy="216" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="375" cy="216" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="415" cy="216" r="14" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="4"/>
+<line x1="408" y1="216" x2="422" y2="216" stroke="#3D6CF6" stroke-width="2.5"/>
+<circle cx="455" cy="216" r="11" fill="#3D6CF6" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="473" cy="216" r="11" fill="#FFFFFF" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="415" y="275.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">WEAK</text>
+<text x="415" y="302.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">a few ions</text>
+<rect x="592" y="60" width="206" height="178" rx="8" fill="#DCE5FE" stroke="none" stroke-width="0"/>
+<path d="M582,20 L590,26 V230 Q590,240 600,240 H790 Q800,240 800,230 V26 L808,20" fill="none" stroke="#3D6CF6" stroke-width="5"/>
+<circle cx="613" cy="90" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="631" cy="90" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="662" cy="90" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="680" cy="90" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="711" cy="90" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="729" cy="90" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="760" cy="90" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="778" cy="90" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="637" cy="132" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="655" cy="132" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="686" cy="132" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="704" cy="132" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="735" cy="132" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="753" cy="132" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="613" cy="174" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="631" cy="174" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="662" cy="174" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="680" cy="174" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="711" cy="174" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="729" cy="174" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="760" cy="174" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="778" cy="174" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="637" cy="216" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="655" cy="216" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="686" cy="216" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="704" cy="216" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="735" cy="216" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<circle cx="753" cy="216" r="11" fill="#9EB5FA" stroke="#3D6CF6" stroke-width="3.5"/>
+<text x="695" y="275.9" font-size="17" font-weight="600" text-anchor="middle" letter-spacing="1.6" fill="#3D6CF6">NON-ELECTROLYTE</text>
+<text x="695" y="302.9" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#3D6CF6">no ions</text>
+</svg>
