@@ -33,20 +33,45 @@ SITE_TITLE = BOOK["title"]
 # Markdown (a small, predictable subset)
 #   paragraphs, ### subheadings, 1. ordered lists, - bullet lists,
 #   **bold**, *italic*, and figures:  ![alt text](images/file.png "Caption")
+#   H~2~O subscripts, Na^+^ superscripts, {top // bottom} fractions,
+#   [[2.4.1]] links to a lesson, [text](https://...) links to other sites,
+#   "> " equations, | tables |, and ::: boxes (example, deeper, quiz).
+#   README.md shows each of these.
 # --------------------------------------------------------------------------
 
 def esc(s):
     return html.escape(s, quote=True)
 
 
-def inline(s):
+LESSONS = {}        # lesson id -> lesson, filled in by build_model()
+LINK_PROBLEMS = []  # [[x.y.z]] links that point at no finished lesson
+
+
+def inline(s, prefix=""):
     s = esc(s)
+
+    def lesson_link(m):
+        l = LESSONS.get(m[1])
+        if not l or not l.get("href"):
+            LINK_PROBLEMS.append(f"link to a lesson that does not exist: [[{m[1]}]]")
+            return m[1]
+        return f'<a href="{prefix}{l["href"]}">{esc(l["id"])} {esc(l["title"])}</a>'
+
+    s = re.sub(r"\[\[([\d.]+)\]\]", lesson_link, s)
+    s = re.sub(r"\[([^\[\]]+)\]\((https://[^\s)]+)\)", r'<a href="\2" rel="noopener">\1</a>', s)
+    s = re.sub(r"\{([^{}]+?) // ([^{}]+?)\}",
+               r'<span class="frac"><span>\1</span><span class="vh"> / </span><span>\2</span></span>', s)
+    s = re.sub(r"\^([^\s^]{1,14})\^", r"<sup>\1</sup>", s)
+    s = re.sub(r"~([^\s~]{1,14})~", r"<sub>\1</sub>", s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
     return s
 
 
-def png_size(path):
+def image_size(path):
+    if path.suffix == ".svg":
+        m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', path.read_text(encoding="utf-8")[:600])
+        return (round(float(m[1])), round(float(m[2]))) if m else None
     with open(path, "rb") as f:
         head = f.read(24)
     if head[:8] != b"\x89PNG\r\n\x1a\n":
@@ -58,16 +83,16 @@ IMG_RE = re.compile(r'^!\[(?P<alt>.*?)\]\((?P<src>\S+?)(?: "(?P<cap>.*)")?\)$')
 
 
 def figure(alt, src, cap, prefix):
-    size = png_size(STATIC / src)
+    size = image_size(STATIC / src) if (STATIC / src).exists() else None
     if size is None:
-        sys.exit(f"Image not found or not a PNG: static/{src}")
+        sys.exit(f"Image not found, or not a PNG or SVG: static/{src}")
     w, h = size
     img = (
         f'<img src="{prefix}{esc(src)}" alt="{esc(alt)}" width="{w}" height="{h}" '
         f'style="--w:{w}" loading="lazy" decoding="async">'
     )
     if cap:
-        return f'<figure class="fig">{img}<figcaption>{inline(cap)}</figcaption></figure>'
+        return f'<figure class="fig">{img}<figcaption>{inline(cap, prefix)}</figcaption></figure>'
     return f'<figure class="fig bare">{img}</figure>'
 
 
@@ -75,7 +100,59 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def table(lines, prefix):
+    rows = [[c.strip() for c in l.strip().strip("|").split("|")] for l in lines]
+    head = "".join(f'<th scope="col">{inline(c, prefix)}</th>' for c in rows[0])
+    body = "".join("<tr>" + "".join(f"<td>{inline(c, prefix)}</td>" for c in r) + "</tr>" for r in rows[2:])
+    return (f'<div class="table-wrap" tabindex="0"><table><thead><tr>{head}</tr></thead>'
+            f"<tbody>{body}</tbody></table></div>")
+
+
+def quiz(text, prefix):
+    items = []
+    for q in re.split(r"^Q:\s*", text, flags=re.M)[1:]:
+        q, _, a = q.partition("\nA:")
+        if not a.strip():
+            sys.exit(f"Quiz question without an answer: {q[:60]}")
+        items.append(f"<li><p>{inline(' '.join(q.split()), prefix)}</p>"
+                     f"<details><summary>Show answer</summary><p>{inline(' '.join(a.split()), prefix)}</p></details></li>")
+    return ('<section class="quiz"><h3 id="check-yourself">Check yourself</h3>'
+            f'<ol>{"".join(items)}</ol></section>')
+
+
 def markdown(text, prefix):
+    """Split out the ::: boxes, then hand ordinary text to blocks()."""
+    out, buf, box = [], [], None
+    for line in text.strip().split("\n"):
+        if line.startswith(":::"):
+            inner = "\n".join(buf)
+            buf = []
+            if box is None:
+                out.append(blocks(inner, prefix))
+                kind, _, title = line[3:].strip().partition(" ")
+                if kind not in ("example", "deeper", "quiz"):
+                    sys.exit(f"Unknown box: {line}")
+                box = (kind, title)
+            else:
+                kind, title = box
+                if kind == "quiz":
+                    out.append(quiz(inner, prefix))
+                elif kind == "example":
+                    out.append(f'<section class="example"><div class="box-label">Worked example</div>'
+                               f"<h3>{inline(title, prefix)}</h3>{blocks(inner, prefix)}</section>")
+                else:
+                    out.append(f'<details class="deeper"><summary><span class="box-label">Going deeper</span>'
+                               f"<span>{inline(title, prefix)}</span></summary>{blocks(inner, prefix)}</details>")
+                box = None
+        else:
+            buf.append(line)
+    if box:
+        sys.exit(f"Box never closed with ::: ({box})")
+    out.append(blocks("\n".join(buf), prefix))
+    return "\n".join(o for o in out if o)
+
+
+def blocks(text, prefix):
     out = []
     for block in re.split(r"\n\s*\n", text.strip()):
         lines = [l.rstrip() for l in block.split("\n") if l.strip()]
@@ -87,25 +164,29 @@ def markdown(text, prefix):
             out.append(figure(m["alt"], m["src"], m["cap"], prefix))
         elif first.startswith("### "):
             title = first[4:].strip()
-            out.append(f'<h3 id="{slugify(title)}">{inline(title)}</h3>')
+            out.append(f'<h3 id="{slugify(title)}">{inline(title, prefix)}</h3>')
         elif all(re.match(r"\d+\.\s", l) for l in lines):
             start = int(re.match(r"(\d+)\.", first).group(1))
-            items = "".join(f"<li>{inline(re.sub(r'^\d+\.\s+', '', l))}</li>" for l in lines)
+            items = "".join("<li>" + inline(re.sub(r"^\d+\.\s+", "", l), prefix) + "</li>" for l in lines)
             attr = f' start="{start}"' if start != 1 else ""
             out.append(f"<ol{attr}>{items}</ol>")
         elif all(l.startswith("- ") for l in lines):
-            items = "".join(f"<li>{inline(l[2:])}</li>" for l in lines)
+            items = "".join(f"<li>{inline(l[2:], prefix)}</li>" for l in lines)
             out.append(f"<ul>{items}</ul>")
+        elif all(l.startswith("> ") for l in lines):
+            out.append('<div class="eq">' + "".join(f"<div>{inline(l[2:], prefix)}</div>" for l in lines) + "</div>")
+        elif first.startswith("|") and len(lines) > 2:
+            out.append(table(lines, prefix))
         else:
-            out.append(f"<p>{inline(' '.join(lines))}</p>")
+            out.append(f"<p>{inline(' '.join(lines), prefix)}</p>")
     return "\n".join(out)
 
 
 def first_sentence_text(md, limit=155):
     for block in re.split(r"\n\s*\n", md.strip()):
-        if block.startswith(("!", "#", "1.", "- ")):
+        if block.startswith(("!", "#", "1.", "- ", ":::", "|", ">")):
             continue
-        t = re.sub(r"\*+", "", " ".join(block.split()))
+        t = re.sub(r"\*+|[~^]|\[\[|\]\]", "", " ".join(block.split()))
         return t if len(t) <= limit else t[: limit - 1].rsplit(" ", 1)[0] + "…"
     return ""
 
@@ -130,6 +211,7 @@ def build_model():
                 l["chapter"], l["unit"] = c, u
                 l["slug"] = l["id"].replace(".", "-")
                 l["href"] = f'{u["slug"]}/{l["slug"]}/' if l.get("file") else None
+                LESSONS[l["id"]] = l
                 if l.get("file"):
                     single = len(c["lessons"]) == 1
                     l["page"] = {
@@ -341,7 +423,11 @@ def main():
     cards = []
     first = pages[0]
     for u in BOOK["units"]:
-        cards.append(contents_block("", u, f'Unit {u["id"]} · {u["title"]}'))
+        n = sum(1 for c in u["chapters"] for l in c["lessons"] if l.get("href"))
+        cards.append(
+            f'<details class="unit-card"{" open" if u is BOOK["units"][0] else ""}><summary>'
+            f'<span class="num">Unit {esc(u["id"])}</span><span class="t">{esc(u["title"])}</span>'
+            f'<span class="num count">{n} lessons</span></summary>{contents_block("", u)}</details>')
     home_body = (
         '<article><div class="hero">'
         f'<img src="logo.png" alt="{esc(SITE_TITLE)}" width="1262" height="426">'
@@ -361,9 +447,12 @@ def main():
           "/style.css\n  Cache-Control: public, max-age=31536000, immutable\n\n"
           "/site.js\n  Cache-Control: public, max-age=31536000, immutable\n\n"
           "/images/*\n  Cache-Control: public, max-age=86400\n")
+    # Lesson 1.1 was split up when Unit 1 was reorganised; keep its old address working.
+    write("_redirects", "/unit-1/1-1/ /unit-1/1-6-1/ 301\n/unit-1/1-1 /unit-1/1-6-1/ 301\n")
     write("robots.txt", "User-agent: *\nAllow: /\n")
 
     # Sanity checks
+    problems += LINK_PROBLEMS
     for html_file in DIST.rglob("*.html"):
         text = html_file.read_text(encoding="utf-8")
         for m in re.finditer(r'(?:src|href)="((?:\.\./)*[^"#:?]+?)(?:\?[^"]*)?"', text):
